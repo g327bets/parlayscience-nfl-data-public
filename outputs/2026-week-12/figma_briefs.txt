@@ -1,4 +1,4 @@
-Generated at 2026-11-28 08:06:34 EST
+Generated at 2026-11-29 08:07:23 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
@@ -610,7 +610,7 @@ Support Stats:
   Punts/Game: 5.0
 
 [FEATURED] CARD 4
-HERO: 88.1 Punt Radar Score
+HERO: 89.1 Punt Radar Score
 TEAM: CLE
 MATCHUP: vs LV (Sunday 20:20 ET)
 Support Stats:
@@ -664,7 +664,7 @@ Support Stats:
   Punts/Game: 4.4
 
 CARD 10 (alternate)
-HERO: 72.8 Punt Radar Score
+HERO: 71.9 Punt Radar Score
 TEAM: MIA
 MATCHUP: vs NYJ (Sunday 13:00 ET)
 Support Stats:
