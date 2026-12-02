@@ -1,4 +1,4 @@
-Generated at 2026-12-01 09:14:29 EST
+Generated at 2026-12-02 09:18:46 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
