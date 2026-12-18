@@ -1,0 +1,763 @@
+Generated at 2026-12-18 00:06:55 EST
+
+Copy any block below into a Figma template — text only, full data in JSON
+
+!! Visual layouts are 'TODO - not yet designed' — featured counts below are placeholders (top 20, first 4 featured) and need a design decision.
+
+
+
+═══════════════════════════════════════
+TOUCHDOWN RADAR — TOP 20
+Visual layout: TODO - not yet designed
+═══════════════════════════════════════
+
+[FEATURED] CARD 1
+HERO: 0.97 Expected TD/Game
+PLAYER: Michael Wilson (ARI)
+MATCHUP: vs NYJ (Sunday 16:05 ET)
+Support Stats:
+  Inside 10 Opportunities: 14
+  End Zone Targets: 17
+  TDs (Last 10 Games): 3
+
+[FEATURED] CARD 2
+HERO: 0.75 Expected TD/Game
+PLAYER: Jahmyr Gibbs (DET)
+MATCHUP: @ MIN (Sunday 20:20 ET)
+Support Stats:
+  Inside 10 Opportunities: 31
+  End Zone Targets: 0
+  TDs (Last 10 Games): 16
+
+[FEATURED] CARD 3
+HERO: 0.74 Expected TD/Game
+PLAYER: Kenneth Walker III (KC)
+MATCHUP: vs NE (Monday 20:15 ET)
+Support Stats:
+  Inside 10 Opportunities: 30
+  End Zone Targets: 1
+  TDs (Last 10 Games): 12
+
+[FEATURED] CARD 4
+HERO: 0.72 Expected TD/Game
+PLAYER: Chuba Hubbard (CAR)
+MATCHUP: vs CIN (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 31
+  End Zone Targets: 0
+  TDs (Last 10 Games): 14
+
+CARD 5 (alternate)
+HERO: 0.69 Expected TD/Game
+PLAYER: Josh Jacobs (GB)
+MATCHUP: vs MIA (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 20
+  End Zone Targets: 3
+  TDs (Last 10 Games): 7
+
+CARD 6 (alternate)
+HERO: 0.66 Expected TD/Game
+PLAYER: CeeDee Lamb (DAL)
+MATCHUP: @ LA (Sunday 16:25 ET)
+Support Stats:
+  Inside 10 Opportunities: 10
+  End Zone Targets: 14
+  TDs (Last 10 Games): 7
+
+CARD 7 (alternate)
+HERO: 0.64 Expected TD/Game
+PLAYER: Derrick Henry (BAL)
+MATCHUP: @ PIT (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 21
+  End Zone Targets: 0
+  TDs (Last 10 Games): 7
+
+CARD 8 (alternate)
+HERO: 0.63 Expected TD/Game
+PLAYER: Javonte Williams (DAL)
+MATCHUP: @ LA (Sunday 16:25 ET)
+Support Stats:
+  Inside 10 Opportunities: 28
+  End Zone Targets: 0
+  TDs (Last 10 Games): 12
+
+CARD 9 (alternate)
+HERO: 0.63 Expected TD/Game
+PLAYER: Zach Charbonnet (SEA)
+MATCHUP: @ PHI (Saturday 17:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 28
+  End Zone Targets: 0
+  TDs (Last 10 Games): 7
+
+CARD 10 (alternate)
+HERO: 0.61 Expected TD/Game
+PLAYER: D'Andre Swift (CHI)
+MATCHUP: @ BUF (Saturday 20:20 ET)
+Support Stats:
+  Inside 10 Opportunities: 25
+  End Zone Targets: 0
+  TDs (Last 10 Games): 9
+
+CARD 11 (alternate)
+HERO: 0.57 Expected TD/Game
+PLAYER: Christian McCaffrey (SF)
+MATCHUP: @ LAC (Thursday 20:15 ET)
+Support Stats:
+  Inside 10 Opportunities: 22
+  End Zone Targets: 2
+  TDs (Last 10 Games): 13
+
+CARD 12 (alternate)
+HERO: 0.57 Expected TD/Game
+PLAYER: Jakobi Meyers (JAX)
+MATCHUP: @ HOU (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 11
+  End Zone Targets: 11
+  TDs (Last 10 Games): 1
+
+CARD 13 (alternate)
+HERO: 0.55 Expected TD/Game
+PLAYER: James Cook (BUF)
+MATCHUP: vs CHI (Saturday 20:20 ET)
+Support Stats:
+  Inside 10 Opportunities: 24
+  End Zone Targets: 0
+  TDs (Last 10 Games): 12
+
+CARD 14 (alternate)
+HERO: 0.55 Expected TD/Game
+PLAYER: Ja'Marr Chase (CIN)
+MATCHUP: @ CAR (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 7
+  End Zone Targets: 12
+  TDs (Last 10 Games): 4
+
+CARD 15 (alternate)
+HERO: 0.54 Expected TD/Game
+PLAYER: Jonathan Taylor (IND)
+MATCHUP: @ TEN (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 23
+  End Zone Targets: 0
+  TDs (Last 10 Games): 7
+
+CARD 16 (alternate)
+HERO: 0.53 Expected TD/Game
+PLAYER: Matthew Golden (GB)
+MATCHUP: vs MIA (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 8
+  End Zone Targets: 11
+  TDs (Last 10 Games): 7
+
+CARD 17 (alternate)
+HERO: 0.53 Expected TD/Game
+PLAYER: Tetairoa McMillan (CAR)
+MATCHUP: vs CIN (Sunday 13:00 ET)
+Support Stats:
+  Inside 10 Opportunities: 7
+  End Zone Targets: 9
+  TDs (Last 10 Games): 6
+
+CARD 18 (alternate)
+HERO: 0.51 Expected TD/Game
+PLAYER: Kyle Monangai (CHI)
+MATCHUP: @ BUF (Saturday 20:20 ET)
+Support Stats:
+  Inside 10 Opportunities: 20
+  End Zone Targets: 0
+  TDs (Last 10 Games): 6
+
+CARD 19 (alternate)
+HERO: 0.49 Expected TD/Game
+PLAYER: Kyren Williams (LA)
+MATCHUP: vs DAL (Sunday 16:25 ET)
+Support Stats:
+  Inside 10 Opportunities: 20
+  End Zone Targets: 1
+  TDs (Last 10 Games): 6
+
+CARD 20 (alternate)
+HERO: 0.49 Expected TD/Game
+PLAYER: George Kittle (SF)
+MATCHUP: @ LAC (Thursday 20:15 ET)
+Support Stats:
+  Inside 10 Opportunities: 8
+  End Zone Targets: 10
+  TDs (Last 10 Games): 7
+
+
+═══════════════════════════════════════
+RUNNING BACK SPOTLIGHT — TOP 20
+Visual layout: TODO - not yet designed
+═══════════════════════════════════════
+
+[FEATURED] CARD 1
+HERO: 26.3 Touches/Game
+PLAYER: Jahmyr Gibbs (DET)
+MATCHUP: @ MIN (Sunday 20:20 ET)
+Support Stats:
+  Carries/Game: 21.8
+  Targets/Game: 5.7
+  Snap Share: 74.5%
+
+[FEATURED] CARD 2
+HERO: 23.0 Touches/Game
+PLAYER: Kenneth Walker III (KC)
+MATCHUP: vs NE (Monday 20:15 ET)
+Support Stats:
+  Carries/Game: 19.8
+  Targets/Game: 4.4
+  Snap Share: 73.5%
+
+[FEATURED] CARD 3
+HERO: 21.6 Touches/Game
+PLAYER: Bijan Robinson (ATL)
+MATCHUP: @ WAS (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 18.1
+  Targets/Game: 4.8
+  Snap Share: 74.9%
+
+[FEATURED] CARD 4
+HERO: 21.5 Touches/Game
+PLAYER: Jonathan Taylor (IND)
+MATCHUP: @ TEN (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 18.5
+  Targets/Game: 4.1
+  Snap Share: 77.0%
+
+CARD 5 (alternate)
+HERO: 22.9 Touches/Game
+PLAYER: Chuba Hubbard (CAR)
+MATCHUP: vs CIN (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 19.8
+  Targets/Game: 3.8
+  Snap Share: 81.2%
+
+CARD 6 (alternate)
+HERO: 20.8 Touches/Game
+PLAYER: Tony Pollard (TEN)
+MATCHUP: vs IND (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 18.3
+  Targets/Game: 3.3
+  Snap Share: 71.2%
+
+CARD 7 (alternate)
+HERO: 21.6 Touches/Game
+PLAYER: Bucky Irving (TB)
+MATCHUP: vs NO (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 19.0
+  Targets/Game: 3.2
+  Snap Share: 66.2%
+
+CARD 8 (alternate)
+HERO: 17.4 Touches/Game
+PLAYER: Christian McCaffrey (SF)
+MATCHUP: @ LAC (Thursday 20:15 ET)
+Support Stats:
+  Carries/Game: 13.2
+  Targets/Game: 5.5
+  Snap Share: 70.4%
+
+CARD 9 (alternate)
+HERO: 20.4 Touches/Game
+PLAYER: Javonte Williams (DAL)
+MATCHUP: @ LA (Sunday 16:25 ET)
+Support Stats:
+  Carries/Game: 17.8
+  Targets/Game: 3.0
+  Snap Share: 73.2%
+
+CARD 10 (alternate)
+HERO: 17.2 Touches/Game
+PLAYER: Ashton Jeanty (LV)
+MATCHUP: vs DEN (Sunday 16:25 ET)
+Support Stats:
+  Carries/Game: 12.7
+  Targets/Game: 6.2
+  Snap Share: 67.2%
+
+CARD 11 (alternate)
+HERO: 17.3 Touches/Game
+PLAYER: Jaylen Warren (PIT)
+MATCHUP: vs BAL (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 14.3
+  Targets/Game: 4.3
+  Snap Share: 67.9%
+
+CARD 12 (alternate)
+HERO: 18.5 Touches/Game
+PLAYER: D'Andre Swift (CHI)
+MATCHUP: @ BUF (Saturday 20:20 ET)
+Support Stats:
+  Carries/Game: 15.8
+  Targets/Game: 3.3
+  Snap Share: 60.2%
+
+CARD 13 (alternate)
+HERO: 18.1 Touches/Game
+PLAYER: Jonah Coleman (DEN) [rookie]
+MATCHUP: @ LV (Sunday 16:25 ET)
+Support Stats:
+  Carries/Game: 14.8
+  Targets/Game: 3.9
+  Snap Share: 54.4%
+
+CARD 14 (alternate)
+HERO: 22.3 Touches/Game
+PLAYER: James Cook (BUF)
+MATCHUP: vs CHI (Saturday 20:20 ET)
+Support Stats:
+  Carries/Game: 20.8
+  Targets/Game: 2.1
+  Snap Share: 63.1%
+
+CARD 15 (alternate)
+HERO: 16.4 Touches/Game
+PLAYER: Chase Brown (CIN)
+MATCHUP: @ CAR (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 11.7
+  Targets/Game: 5.7
+  Snap Share: 68.8%
+
+CARD 16 (alternate)
+HERO: 17.8 Touches/Game
+PLAYER: Breece Hall (NYJ)
+MATCHUP: @ ARI (Sunday 16:05 ET)
+Support Stats:
+  Carries/Game: 14.9
+  Targets/Game: 3.8
+  Snap Share: 51.9%
+
+CARD 17 (alternate)
+HERO: 18.0 Touches/Game
+PLAYER: Josh Jacobs (GB)
+MATCHUP: vs MIA (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 14.6
+  Targets/Game: 4.0
+  Snap Share: 52.0%
+
+CARD 18 (alternate)
+HERO: 15.7 Touches/Game
+PLAYER: Kyren Williams (LA)
+MATCHUP: vs DAL (Sunday 16:25 ET)
+Support Stats:
+  Carries/Game: 12.4
+  Targets/Game: 4.5
+  Snap Share: 63.8%
+
+CARD 19 (alternate)
+HERO: 17.3 Touches/Game
+PLAYER: Cam Skattebo (NYG)
+MATCHUP: vs CLE (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 15.4
+  Targets/Game: 2.6
+  Snap Share: 60.3%
+
+CARD 20 (alternate)
+HERO: 18.2 Touches/Game
+PLAYER: Zach Charbonnet (SEA)
+MATCHUP: @ PHI (Saturday 17:00 ET)
+Support Stats:
+  Carries/Game: 16.3
+  Targets/Game: 2.2
+  Snap Share: 59.2%
+
+
+═══════════════════════════════════════
+WIDE RECEIVER SPOTLIGHT — TOP 20
+Visual layout: TODO - not yet designed
+═══════════════════════════════════════
+
+[FEATURED] CARD 1
+HERO: 13.3 Targets/Game
+PLAYER: Puka Nacua (LA)
+MATCHUP: vs DAL (Sunday 16:25 ET)
+Support Stats:
+  Target Share: 34.1%
+  Red Zone Targets: 12
+  Receptions/Game: 10.0
+
+[FEATURED] CARD 2
+HERO: 11.8 Targets/Game
+PLAYER: CeeDee Lamb (DAL)
+MATCHUP: @ LA (Sunday 16:25 ET)
+Support Stats:
+  Target Share: 30.8%
+  Red Zone Targets: 27
+  Receptions/Game: 7.7
+
+[FEATURED] CARD 3
+HERO: 9.9 Targets/Game
+PLAYER: Amon-Ra St. Brown (DET)
+MATCHUP: @ MIN (Sunday 20:20 ET)
+Support Stats:
+  Target Share: 28.1%
+  Red Zone Targets: 25
+  Receptions/Game: 7.2
+
+[FEATURED] CARD 4
+HERO: 10.2 Targets/Game
+PLAYER: Ja'Marr Chase (CIN)
+MATCHUP: @ CAR (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 26.1%
+  Red Zone Targets: 18
+  Receptions/Game: 6.8
+
+CARD 5 (alternate)
+HERO: 9.8 Targets/Game
+PLAYER: Michael Wilson (ARI)
+MATCHUP: vs NYJ (Sunday 16:05 ET)
+Support Stats:
+  Target Share: 23.0%
+  Red Zone Targets: 20
+  Receptions/Game: 5.7
+
+CARD 6 (alternate)
+HERO: 10.0 Targets/Game
+PLAYER: Justin Jefferson (MIN)
+MATCHUP: vs DET (Sunday 20:20 ET)
+Support Stats:
+  Target Share: 29.9%
+  Red Zone Targets: 14
+  Receptions/Game: 6.2
+
+CARD 7 (alternate)
+HERO: 9.9 Targets/Game
+PLAYER: Jaxon Smith-Njigba (SEA)
+MATCHUP: @ PHI (Saturday 17:00 ET)
+Support Stats:
+  Target Share: 32.1%
+  Red Zone Targets: 16
+  Receptions/Game: 7.3
+
+CARD 8 (alternate)
+HERO: 10.2 Targets/Game
+PLAYER: Chris Olave (NO)
+MATCHUP: @ TB (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 25.2%
+  Red Zone Targets: 10
+  Receptions/Game: 6.4
+
+CARD 9 (alternate)
+HERO: 9.9 Targets/Game
+PLAYER: DeVonta Smith (PHI)
+MATCHUP: vs SEA (Saturday 17:00 ET)
+Support Stats:
+  Target Share: 29.8%
+  Red Zone Targets: 5
+  Receptions/Game: 5.8
+
+CARD 10 (alternate)
+HERO: 9.4 Targets/Game
+PLAYER: Matthew Golden (GB)
+MATCHUP: vs MIA (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 24.7%
+  Red Zone Targets: 19
+  Receptions/Game: 5.3
+
+CARD 11 (alternate)
+HERO: 9.2 Targets/Game
+PLAYER: Malik Nabers (NYG)
+MATCHUP: vs CLE (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 25.2%
+  Red Zone Targets: 14
+  Receptions/Game: 6.0
+
+CARD 12 (alternate)
+HERO: 8.8 Targets/Game
+PLAYER: George Pickens (DAL)
+MATCHUP: @ LA (Sunday 16:25 ET)
+Support Stats:
+  Target Share: 22.9%
+  Red Zone Targets: 14
+  Receptions/Game: 5.4
+
+CARD 13 (alternate)
+HERO: 8.7 Targets/Game
+PLAYER: Drake London (ATL)
+MATCHUP: @ WAS (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 26.3%
+  Red Zone Targets: 14
+  Receptions/Game: 5.5
+
+CARD 14 (alternate)
+HERO: 8.5 Targets/Game
+PLAYER: Tetairoa McMillan (CAR)
+MATCHUP: vs CIN (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 21.6%
+  Red Zone Targets: 17
+  Receptions/Game: 5.5
+
+CARD 15 (alternate)
+HERO: 8.1 Targets/Game
+PLAYER: Parker Washington (JAX)
+MATCHUP: @ HOU (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 24.7%
+  Red Zone Targets: 15
+  Receptions/Game: 4.4
+
+CARD 16 (alternate)
+HERO: 8.2 Targets/Game
+PLAYER: Davante Adams (LA)
+MATCHUP: vs DAL (Sunday 16:25 ET)
+Support Stats:
+  Target Share: 18.6%
+  Red Zone Targets: 7
+  Receptions/Game: 5.0
+
+CARD 17 (alternate)
+HERO: 8.2 Targets/Game
+PLAYER: Zay Flowers (BAL)
+MATCHUP: @ PIT (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 25.5%
+  Red Zone Targets: 10
+  Receptions/Game: 5.5
+
+CARD 18 (alternate)
+HERO: 8.0 Targets/Game
+PLAYER: Garrett Wilson (NYJ)
+MATCHUP: @ ARI (Sunday 16:05 ET)
+Support Stats:
+  Target Share: 24.2%
+  Red Zone Targets: 11
+  Receptions/Game: 5.2
+
+CARD 19 (alternate)
+HERO: 7.8 Targets/Game
+PLAYER: Christian Watson (GB)
+MATCHUP: vs MIA (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 20.4%
+  Red Zone Targets: 10
+  Receptions/Game: 5.1
+
+CARD 20 (alternate)
+HERO: 7.6 Targets/Game
+PLAYER: Nico Collins (HOU)
+MATCHUP: vs JAX (Sunday 13:00 ET)
+Support Stats:
+  Target Share: 20.0%
+  Red Zone Targets: 11
+  Receptions/Game: 5.1
+
+
+═══════════════════════════════════════
+POSITION MATCHUPS — TOP 20
+Visual layout: TODO - not yet designed
+═══════════════════════════════════════
+
+--- WR — most vulnerable defences (matchup signal: very weak, rho 0.034) ---
+1. MIA (@ GB)  score 93.3
+2. TEN (vs IND)  score 88.0
+3. NE (@ KC)  score 87.5
+4. DAL (@ LA)  score 84.5
+5. LAC (vs SF)  score 80.2
+
+
+═══════════════════════════════════════
+PUNT RADAR — TOP 20
+Visual layout: TODO - not yet designed
+═══════════════════════════════════════
+
+[FEATURED] CARD 1
+HERO: 98.8 Punt Radar Score
+TEAM: PHI
+MATCHUP: vs SEA (Saturday 17:00 ET)
+Support Stats:
+  Offensive Punt Rank: 1 of 32
+  Defensive Stop Rank: 21 of 32
+  Punts/Game: 4.9
+
+[FEATURED] CARD 2
+HERO: 91.2 Punt Radar Score
+TEAM: MIA
+MATCHUP: @ GB (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 2 of 32
+  Defensive Stop Rank: 31 of 32
+  Punts/Game: 3.8
+
+[FEATURED] CARD 3
+HERO: 90.0 Punt Radar Score
+TEAM: ARI
+MATCHUP: vs NYJ (Sunday 16:05 ET)
+Support Stats:
+  Offensive Punt Rank: 3 of 32
+  Defensive Stop Rank: 28 of 32
+  Punts/Game: 4.4
+
+[FEATURED] CARD 4
+HERO: 90.0 Punt Radar Score
+TEAM: DEN
+MATCHUP: @ LV (Sunday 16:25 ET)
+Support Stats:
+  Offensive Punt Rank: 3 of 32
+  Defensive Stop Rank: 4 of 32
+  Punts/Game: 4.7
+
+CARD 5 (alternate)
+HERO: 84.1 Punt Radar Score
+TEAM: CLE
+MATCHUP: @ NYG (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 5 of 32
+  Defensive Stop Rank: 3 of 32
+  Punts/Game: 4.6
+
+CARD 6 (alternate)
+HERO: 83.8 Punt Radar Score
+TEAM: PIT
+MATCHUP: vs BAL (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 6 of 32
+  Defensive Stop Rank: 18 of 32
+  Punts/Game: 4.1
+
+CARD 7 (alternate)
+HERO: 81.7 Punt Radar Score
+TEAM: WAS
+MATCHUP: vs ATL (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 7 of 32
+  Defensive Stop Rank: 14 of 32
+  Punts/Game: 4.5
+
+CARD 8 (alternate)
+HERO: 76.7 Punt Radar Score
+TEAM: MIN
+MATCHUP: vs DET (Sunday 20:20 ET)
+Support Stats:
+  Offensive Punt Rank: 8 of 32
+  Defensive Stop Rank: 2 of 32
+  Punts/Game: 4.0
+
+CARD 9 (alternate)
+HERO: 68.1 Punt Radar Score
+TEAM: ATL
+MATCHUP: @ WAS (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 9 of 32
+  Defensive Stop Rank: 15 of 32
+  Punts/Game: 4.1
+
+CARD 10 (alternate)
+HERO: 67.8 Punt Radar Score
+TEAM: TEN
+MATCHUP: vs IND (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 10 of 32
+  Defensive Stop Rank: 32 of 32
+  Punts/Game: 3.8
+
+CARD 11 (alternate)
+HERO: 67.2 Punt Radar Score
+TEAM: NYJ
+MATCHUP: @ ARI (Sunday 16:05 ET)
+Support Stats:
+  Offensive Punt Rank: 11 of 32
+  Defensive Stop Rank: 10 of 32
+  Punts/Game: 3.8
+
+CARD 12 (alternate)
+HERO: 65.6 Punt Radar Score
+TEAM: BAL
+MATCHUP: @ PIT (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 12 of 32
+  Defensive Stop Rank: 17 of 32
+  Punts/Game: 4.2
+
+CARD 13 (alternate)
+HERO: 65.0 Punt Radar Score
+TEAM: HOU
+MATCHUP: vs JAX (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 13 of 32
+  Defensive Stop Rank: 19 of 32
+  Punts/Game: 3.9
+
+CARD 14 (alternate)
+HERO: 63.1 Punt Radar Score
+TEAM: TB
+MATCHUP: vs NO (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 14 of 32
+  Defensive Stop Rank: 20 of 32
+  Punts/Game: 4.0
+
+CARD 15 (alternate)
+HERO: 57.8 Punt Radar Score
+TEAM: LAC
+MATCHUP: vs SF (Thursday 20:15 ET)
+Support Stats:
+  Offensive Punt Rank: 15 of 32
+  Defensive Stop Rank: 27 of 32
+  Punts/Game: 3.8
+
+CARD 16 (alternate)
+HERO: 51.2 Punt Radar Score
+TEAM: NYG
+MATCHUP: vs CLE (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 16 of 32
+  Defensive Stop Rank: 6 of 32
+  Punts/Game: 4.0
+
+CARD 17 (alternate)
+HERO: 50.3 Punt Radar Score
+TEAM: NE
+MATCHUP: @ KC (Monday 20:15 ET)
+Support Stats:
+  Offensive Punt Rank: 17 of 32
+  Defensive Stop Rank: 8 of 32
+  Punts/Game: 4.0
+
+CARD 18 (alternate)
+HERO: 49.1 Punt Radar Score
+TEAM: GB
+MATCHUP: vs MIA (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 18 of 32
+  Defensive Stop Rank: 24 of 32
+  Punts/Game: 3.7
+
+CARD 19 (alternate)
+HERO: 46.6 Punt Radar Score
+TEAM: NO
+MATCHUP: @ TB (Sunday 13:00 ET)
+Support Stats:
+  Offensive Punt Rank: 19 of 32
+  Defensive Stop Rank: 23 of 32
+  Punts/Game: 3.7
+
+CARD 20 (alternate)
+HERO: 40.6 Punt Radar Score
+TEAM: SEA
+MATCHUP: @ PHI (Saturday 17:00 ET)
+Support Stats:
+  Offensive Punt Rank: 20 of 32
+  Defensive Stop Rank: 1 of 32
+  Punts/Game: 3.8
