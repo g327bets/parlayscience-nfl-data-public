@@ -14,7 +14,7 @@
     "completed_weeks": 14,
     "first_kickoff": "2026-12-17",
     "last_game": "2026-12-21",
-    "generated_at_et": "2026-12-18T00:16:46-05:00",
+    "generated_at_et": "2026-12-18T10:13:15-05:00",
     "label": "2026-week-15"
   },
   "method": {
@@ -40,35 +40,10 @@
     }
   },
   "board_size": 20,
-  "total_eligible": 63,
+  "total_eligible": 53,
   "items": [
     {
       "rank": 1,
-      "player_id": "00-0039075",
-      "player_name": "P.Nacua",
-      "player_full_name": "Puka Nacua",
-      "first_name": "Puka",
-      "last_name": "Nacua",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ipy6qw7hdygdfc8k86ba",
-      "team": "LA",
-      "position": "WR",
-      "opponent": "vs DAL",
-      "kickoff": "Sunday 16:25 ET",
-      "score": 6.441,
-      "games_played": 16,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 13.2857,
-      "target_share": 0.3407,
-      "red_zone_targets_per_game": 1.7143,
-      "receptions_per_game": 10.0,
-      "rec_yards_per_game": 102.1429,
-      "targets": 93,
-      "receptions": 70,
-      "red_zone_targets": 12
-    },
-    {
-      "rank": 2,
       "player_id": "00-0036358",
       "player_name": "C.Lamb",
       "player_full_name": "CeeDee Lamb",
@@ -93,7 +68,7 @@
       "red_zone_targets": 27
     },
     {
-      "rank": 3,
+      "rank": 2,
       "player_id": "00-0036963",
       "player_name": "A.St. Brown",
       "player_full_name": "Amon-Ra St. Brown",
@@ -118,7 +93,7 @@
       "red_zone_targets": 25
     },
     {
-      "rank": 4,
+      "rank": 3,
       "player_id": "00-0036900",
       "player_name": "J.Chase",
       "player_full_name": "Ja'Marr Chase",
@@ -143,32 +118,7 @@
       "red_zone_targets": 18
     },
     {
-      "rank": 5,
-      "player_id": "00-0038559",
-      "player_name": "Mi.Wilson",
-      "player_full_name": "Michael Wilson",
-      "first_name": "Michael",
-      "last_name": "Wilson",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hm2b9z4zujjmbiyldh8n",
-      "team": "ARI",
-      "position": "WR",
-      "opponent": "vs NYJ",
-      "kickoff": "Sunday 16:05 ET",
-      "score": 4.925,
-      "games_played": 17,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 9.7778,
-      "target_share": 0.2304,
-      "red_zone_targets_per_game": 2.2222,
-      "receptions_per_game": 5.6667,
-      "rec_yards_per_game": 60.6667,
-      "targets": 88,
-      "receptions": 51,
-      "red_zone_targets": 20
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "player_id": "00-0036322",
       "player_name": "J.Jefferson",
       "player_full_name": "Justin Jefferson",
@@ -193,7 +143,7 @@
       "red_zone_targets": 14
     },
     {
-      "rank": 7,
+      "rank": 5,
       "player_id": "00-0038543",
       "player_name": "J.Smith-Njigba",
       "player_full_name": "Jaxon Smith-Njigba",
@@ -218,7 +168,7 @@
       "red_zone_targets": 16
     },
     {
-      "rank": 8,
+      "rank": 6,
       "player_id": "00-0037239",
       "player_name": "C.Olave",
       "player_full_name": "Chris Olave",
@@ -243,7 +193,7 @@
       "red_zone_targets": 10
     },
     {
-      "rank": 9,
+      "rank": 7,
       "player_id": "00-0036912",
       "player_name": "D.Smith",
       "player_full_name": "DeVonta Smith",
@@ -268,7 +218,7 @@
       "red_zone_targets": 5
     },
     {
-      "rank": 10,
+      "rank": 8,
       "player_id": "00-0040667",
       "player_name": "M.Golden",
       "player_full_name": "Matthew Golden",
@@ -293,7 +243,7 @@
       "red_zone_targets": 19
     },
     {
-      "rank": 11,
+      "rank": 9,
       "player_id": "00-0039337",
       "player_name": "M.Nabers",
       "player_full_name": "Malik Nabers",
@@ -318,7 +268,7 @@
       "red_zone_targets": 14
     },
     {
-      "rank": 12,
+      "rank": 10,
       "player_id": "00-0037247",
       "player_name": "G.Pickens",
       "player_full_name": "George Pickens",
@@ -343,7 +293,7 @@
       "red_zone_targets": 14
     },
     {
-      "rank": 13,
+      "rank": 11,
       "player_id": "00-0037238",
       "player_name": "D.London",
       "player_full_name": "Drake London",
@@ -368,7 +318,7 @@
       "red_zone_targets": 14
     },
     {
-      "rank": 14,
+      "rank": 12,
       "player_id": "00-0040124",
       "player_name": "T.McMillan",
       "player_full_name": "Tetairoa McMillan",
@@ -393,7 +343,7 @@
       "red_zone_targets": 17
     },
     {
-      "rank": 15,
+      "rank": 13,
       "player_id": "00-0038606",
       "player_name": "P.Washington",
       "player_full_name": "Parker Washington",
@@ -418,32 +368,7 @@
       "red_zone_targets": 15
     },
     {
-      "rank": 16,
-      "player_id": "00-0031381",
-      "player_name": "D.Adams",
-      "player_full_name": "Davante Adams",
-      "first_name": "Davante",
-      "last_name": "Adams",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdzluk4xau3arxqk9zsl",
-      "team": "LA",
-      "position": "WR",
-      "opponent": "vs DAL",
-      "kickoff": "Sunday 16:25 ET",
-      "score": 3.973,
-      "games_played": 14,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 8.1667,
-      "target_share": 0.1856,
-      "red_zone_targets_per_game": 1.1667,
-      "receptions_per_game": 5.0,
-      "rec_yards_per_game": 80.0,
-      "targets": 49,
-      "receptions": 30,
-      "red_zone_targets": 7
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "player_id": "00-0039064",
       "player_name": "Z.Flowers",
       "player_full_name": "Zay Flowers",
@@ -456,7 +381,7 @@
       "kickoff": "Sunday 13:00 ET",
       "score": 3.931,
       "games_played": 17,
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [],
       "targets_per_game": 8.1667,
       "target_share": 0.2552,
@@ -468,7 +393,7 @@
       "red_zone_targets": 10
     },
     {
-      "rank": 18,
+      "rank": 15,
       "player_id": "00-0037740",
       "player_name": "G.Wilson",
       "player_full_name": "Garrett Wilson",
@@ -493,7 +418,7 @@
       "red_zone_targets": 11
     },
     {
-      "rank": 19,
+      "rank": 16,
       "player_id": "00-0038124",
       "player_name": "C.Watson",
       "player_full_name": "Christian Watson",
@@ -518,7 +443,7 @@
       "red_zone_targets": 10
     },
     {
-      "rank": 20,
+      "rank": 17,
       "player_id": "00-0036554",
       "player_name": "N.Collins",
       "player_full_name": "Nico Collins",
@@ -543,7 +468,7 @@
       "red_zone_targets": 11
     },
     {
-      "rank": 21,
+      "rank": 18,
       "player_id": "00-0036410",
       "player_name": "T.Higgins",
       "player_full_name": "Tee Higgins",
@@ -568,7 +493,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 22,
+      "rank": 19,
       "player_id": "00-0041438",
       "player_name": "C.Tate",
       "player_full_name": "Carnell Tate",
@@ -595,7 +520,7 @@
       "red_zone_targets": 6
     },
     {
-      "rank": 23,
+      "rank": 20,
       "player_id": "00-0040129",
       "player_name": "E.Egbuka",
       "player_full_name": "Emeka Egbuka",
@@ -620,7 +545,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 24,
+      "rank": 21,
       "player_id": "00-0034960",
       "player_name": "J.Meyers",
       "player_full_name": "Jakobi Meyers",
@@ -645,7 +570,7 @@
       "red_zone_targets": 21
     },
     {
-      "rank": 25,
+      "rank": 22,
       "player_id": "00-0033040",
       "player_name": "T.Hill",
       "player_full_name": "Tyreek Hill",
@@ -672,7 +597,7 @@
       "red_zone_targets": 0
     },
     {
-      "rank": 26,
+      "rank": 23,
       "player_id": "00-0035640",
       "player_name": "D.Metcalf",
       "player_full_name": "DK Metcalf",
@@ -697,7 +622,7 @@
       "red_zone_targets": 6
     },
     {
-      "rank": 27,
+      "rank": 24,
       "player_id": "00-0034827",
       "player_name": "D.Moore",
       "player_full_name": "DJ Moore",
@@ -722,7 +647,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 28,
+      "rank": 25,
       "player_id": "00-0031588",
       "player_name": "S.Diggs",
       "player_full_name": "Stefon Diggs",
@@ -747,7 +672,7 @@
       "red_zone_targets": 10
     },
     {
-      "rank": 29,
+      "rank": 26,
       "player_id": "00-0039491",
       "player_name": "J.Coker",
       "player_full_name": "Jalen Coker",
@@ -772,7 +697,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 30,
+      "rank": 27,
       "player_id": "00-0040735",
       "player_name": "L.Burden",
       "player_full_name": "Luther Burden III",
@@ -797,7 +722,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 31,
+      "rank": 28,
       "player_id": "00-0031408",
       "player_name": "M.Evans",
       "player_full_name": "Mike Evans",
@@ -808,46 +733,21 @@
       "position": "WR",
       "opponent": "@ LAC",
       "kickoff": "Thursday 20:15 ET",
-      "score": 3.193,
-      "games_played": 10,
+      "score": 3.195,
+      "games_played": 11,
       "injury_flag": "Questionable",
       "flags": [],
-      "targets_per_game": 6.4,
-      "target_share": 0.2085,
-      "red_zone_targets_per_game": 1.2,
-      "receptions_per_game": 4.0,
-      "rec_yards_per_game": 64.0,
-      "targets": 64,
-      "receptions": 40,
+      "targets_per_game": 6.4545,
+      "target_share": 0.2076,
+      "red_zone_targets_per_game": 1.0909,
+      "receptions_per_game": 4.0909,
+      "rec_yards_per_game": 67.8182,
+      "targets": 71,
+      "receptions": 45,
       "red_zone_targets": 12
     },
     {
-      "rank": 32,
-      "player_id": "00-0035676",
-      "player_name": "A.Brown",
-      "player_full_name": "A.J. Brown",
-      "first_name": "A.J.",
-      "last_name": "Brown",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qfhvjyssf0lwsh0kienp",
-      "team": "NE",
-      "position": "WR",
-      "opponent": "@ KC",
-      "kickoff": "Monday 20:15 ET",
-      "score": 3.143,
-      "games_played": 15,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 6.5,
-      "target_share": 0.194,
-      "red_zone_targets_per_game": 0.75,
-      "receptions_per_game": 2.75,
-      "rec_yards_per_game": 32.0,
-      "targets": 26,
-      "receptions": 11,
-      "red_zone_targets": 3
-    },
-    {
-      "rank": 33,
+      "rank": 29,
       "player_id": "00-0041523",
       "player_name": "C.Douglas",
       "player_full_name": "Caleb Douglas",
@@ -874,7 +774,7 @@
       "red_zone_targets": 8
     },
     {
-      "rank": 34,
+      "rank": 30,
       "player_id": "00-0041547",
       "player_name": "K.Concepcion",
       "player_full_name": "KC Concepcion",
@@ -901,57 +801,7 @@
       "red_zone_targets": 5
     },
     {
-      "rank": 35,
-      "player_id": "00-0030279",
-      "player_name": "K.Allen",
-      "player_full_name": "Keenan Allen",
-      "first_name": "Keenan",
-      "last_name": "Allen",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cldoddx3sjdogmntzwb0",
-      "team": "SF",
-      "position": "WR",
-      "opponent": "@ LAC",
-      "kickoff": "Thursday 20:15 ET",
-      "score": 2.994,
-      "games_played": 17,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 6.3077,
-      "target_share": 0.1794,
-      "red_zone_targets_per_game": 0.4615,
-      "receptions_per_game": 4.6154,
-      "rec_yards_per_game": 45.4615,
-      "targets": 82,
-      "receptions": 60,
-      "red_zone_targets": 6
-    },
-    {
-      "rank": 36,
-      "player_id": "00-0038117",
-      "player_name": "W.Robinson",
-      "player_full_name": "Wan'Dale Robinson",
-      "first_name": "Wan'Dale",
-      "last_name": "Robinson",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e4fazi7xfvo5c7aquenn",
-      "team": "TEN",
-      "position": "WR",
-      "opponent": "vs IND",
-      "kickoff": "Sunday 13:00 ET",
-      "score": 2.985,
-      "games_played": 16,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 6.0,
-      "target_share": 0.1782,
-      "red_zone_targets_per_game": 1.1111,
-      "receptions_per_game": 4.2222,
-      "rec_yards_per_game": 30.2222,
-      "targets": 54,
-      "receptions": 38,
-      "red_zone_targets": 10
-    },
-    {
-      "rank": 37,
+      "rank": 31,
       "player_id": "00-0039424",
       "player_name": "D.Vele",
       "player_full_name": "Devaughn Vele",
@@ -976,7 +826,7 @@
       "red_zone_targets": 15
     },
     {
-      "rank": 38,
+      "rank": 32,
       "player_id": "00-0038997",
       "player_name": "J.Downs",
       "player_full_name": "Josh Downs",
@@ -1001,7 +851,7 @@
       "red_zone_targets": 11
     },
     {
-      "rank": 39,
+      "rank": 33,
       "player_id": "00-0039890",
       "player_name": "A.Mitchell",
       "player_full_name": "Adonai Mitchell",
@@ -1026,7 +876,7 @@
       "red_zone_targets": 6
     },
     {
-      "rank": 40,
+      "rank": 34,
       "player_id": "00-0037240",
       "player_name": "J.Williams",
       "player_full_name": "Jameson Williams",
@@ -1051,7 +901,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 41,
+      "rank": 35,
       "player_id": "00-0039067",
       "player_name": "R.Rice",
       "player_full_name": "Rashee Rice",
@@ -1076,7 +926,32 @@
       "red_zone_targets": 9
     },
     {
-      "rank": 42,
+      "rank": 36,
+      "player_id": "00-0030279",
+      "player_name": "K.Allen",
+      "player_full_name": "Keenan Allen",
+      "first_name": "Keenan",
+      "last_name": "Allen",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cldoddx3sjdogmntzwb0",
+      "team": "SF",
+      "position": "WR",
+      "opponent": "@ LAC",
+      "kickoff": "Thursday 20:15 ET",
+      "score": 2.893,
+      "games_played": 17,
+      "injury_flag": "",
+      "flags": [],
+      "targets_per_game": 6.0714,
+      "target_share": 0.1728,
+      "red_zone_targets_per_game": 0.5,
+      "receptions_per_game": 4.4286,
+      "rec_yards_per_game": 43.1429,
+      "targets": 85,
+      "receptions": 62,
+      "red_zone_targets": 7
+    },
+    {
+      "rank": 37,
       "player_id": "00-0039919",
       "player_name": "R.Odunze",
       "player_full_name": "Rome Odunze",
@@ -1101,7 +976,7 @@
       "red_zone_targets": 11
     },
     {
-      "rank": 43,
+      "rank": 38,
       "player_id": "00-0036613",
       "player_name": "J.Waddle",
       "player_full_name": "Jaylen Waddle",
@@ -1126,7 +1001,7 @@
       "red_zone_targets": 9
     },
     {
-      "rank": 44,
+      "rank": 39,
       "player_id": "00-0037261",
       "player_name": "K.Shakir",
       "player_full_name": "Khalil Shakir",
@@ -1151,7 +1026,7 @@
       "red_zone_targets": 10
     },
     {
-      "rank": 45,
+      "rank": 40,
       "player_id": "00-0038618",
       "player_name": "X.Hutchinson",
       "player_full_name": "Xavier Hutchinson",
@@ -1164,7 +1039,7 @@
       "kickoff": "Sunday 13:00 ET",
       "score": 2.841,
       "games_played": 15,
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [],
       "targets_per_game": 5.9231,
       "target_share": 0.1507,
@@ -1176,7 +1051,7 @@
       "red_zone_targets": 8
     },
     {
-      "rank": 46,
+      "rank": 41,
       "player_id": "00-0038563",
       "player_name": "T.Tucker",
       "player_full_name": "Tre Tucker",
@@ -1201,7 +1076,7 @@
       "red_zone_targets": 7
     },
     {
-      "rank": 47,
+      "rank": 42,
       "player_id": "00-0041368",
       "player_name": "H.Wallace",
       "player_full_name": "Harrison Wallace III",
@@ -1228,34 +1103,7 @@
       "red_zone_targets": 1
     },
     {
-      "rank": 48,
-      "player_id": "00-0039916",
-      "player_name": "R.Pearsall",
-      "player_full_name": "Ricky Pearsall",
-      "first_name": "Ricky",
-      "last_name": "Pearsall",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rrv2qhkjqagb8ibzwakv",
-      "team": "SF",
-      "position": "WR",
-      "opponent": "@ LAC",
-      "kickoff": "Thursday 20:15 ET",
-      "score": 2.797,
-      "games_played": 9,
-      "injury_flag": "",
-      "flags": [
-        "no_current_data"
-      ],
-      "targets_per_game": 5.8889,
-      "target_share": 0.1667,
-      "red_zone_targets_per_game": 0.4444,
-      "receptions_per_game": 4.0,
-      "rec_yards_per_game": 58.6667,
-      "targets": 0,
-      "receptions": 0,
-      "red_zone_targets": 0
-    },
-    {
-      "rank": 49,
+      "rank": 43,
       "player_id": "00-0041037",
       "player_name": "D.Boston",
       "player_full_name": "Denzel Boston",
@@ -1268,7 +1116,7 @@
       "kickoff": "Sunday 13:00 ET",
       "score": 2.768,
       "games_played": 12,
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [
         "rookie"
       ],
@@ -1282,7 +1130,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 50,
+      "rank": 44,
       "player_id": "00-0041511",
       "player_name": "O.Cooper",
       "player_full_name": "Omar Cooper Jr.",
@@ -1309,32 +1157,7 @@
       "red_zone_targets": 2
     },
     {
-      "rank": 51,
-      "player_id": "00-0035659",
-      "player_name": "T.McLaurin",
-      "player_full_name": "Terry McLaurin",
-      "first_name": "Terry",
-      "last_name": "McLaurin",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tmfl2zruajmkrtcg4zxp",
-      "team": "WAS",
-      "position": "WR",
-      "opponent": "vs ATL",
-      "kickoff": "Sunday 13:00 ET",
-      "score": 2.735,
-      "games_played": 10,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 5.6,
-      "target_share": 0.1564,
-      "red_zone_targets_per_game": 0.8,
-      "receptions_per_game": 3.0,
-      "rec_yards_per_game": 46.0,
-      "targets": 28,
-      "receptions": 15,
-      "red_zone_targets": 4
-    },
-    {
-      "rank": 52,
+      "rank": 45,
       "player_id": "00-0041029",
       "player_name": "J.Tyson",
       "player_full_name": "Jordyn Tyson",
@@ -1361,32 +1184,7 @@
       "red_zone_targets": 4
     },
     {
-      "rank": 53,
-      "player_id": "00-0033307",
-      "player_name": "K.Bourne",
-      "player_full_name": "Kendrick Bourne",
-      "first_name": "Kendrick",
-      "last_name": "Bourne",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yzfa94cmhpcqamrwzdzk",
-      "team": "ARI",
-      "position": "WR",
-      "opponent": "vs NYJ",
-      "kickoff": "Sunday 16:05 ET",
-      "score": 2.686,
-      "games_played": 14,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 5.4286,
-      "target_share": 0.1218,
-      "red_zone_targets_per_game": 1.0,
-      "receptions_per_game": 3.7143,
-      "rec_yards_per_game": 37.5714,
-      "targets": 38,
-      "receptions": 26,
-      "red_zone_targets": 7
-    },
-    {
-      "rank": 54,
+      "rank": 46,
       "player_id": "00-0033555",
       "player_name": "M.Hollins",
       "player_full_name": "Mack Hollins",
@@ -1411,7 +1209,7 @@
       "red_zone_targets": 8
     },
     {
-      "rank": 55,
+      "rank": 47,
       "player_id": "00-0034348",
       "player_name": "C.Sutton",
       "player_full_name": "Courtland Sutton",
@@ -1436,7 +1234,7 @@
       "red_zone_targets": 12
     },
     {
-      "rank": 56,
+      "rank": 48,
       "player_id": "00-0040867",
       "player_name": "M.Lemon",
       "player_full_name": "Makai Lemon",
@@ -1463,7 +1261,7 @@
       "red_zone_targets": 4
     },
     {
-      "rank": 57,
+      "rank": 49,
       "player_id": "00-0039915",
       "player_name": "L.McConkey",
       "player_full_name": "Ladd McConkey",
@@ -1474,21 +1272,21 @@
       "position": "WR",
       "opponent": "vs SF",
       "kickoff": "Thursday 20:15 ET",
-      "score": 2.627,
+      "score": 2.631,
       "games_played": 16,
       "injury_flag": "",
       "flags": [],
-      "targets_per_game": 5.4,
-      "target_share": 0.1636,
-      "red_zone_targets_per_game": 0.7,
-      "receptions_per_game": 3.6,
-      "rec_yards_per_game": 53.3,
-      "targets": 54,
-      "receptions": 36,
-      "red_zone_targets": 7
+      "targets_per_game": 5.3636,
+      "target_share": 0.1549,
+      "red_zone_targets_per_game": 0.8182,
+      "receptions_per_game": 3.5455,
+      "rec_yards_per_game": 51.4545,
+      "targets": 59,
+      "receptions": 39,
+      "red_zone_targets": 9
     },
     {
-      "rank": 58,
+      "rank": 50,
       "player_id": "00-0041489",
       "player_name": "G.Bernard",
       "player_full_name": "Germie Bernard",
@@ -1515,32 +1313,7 @@
       "red_zone_targets": 11
     },
     {
-      "rank": 59,
-      "player_id": "00-0038393",
-      "player_name": "D.Wicks",
-      "player_full_name": "Dontayvion Wicks",
-      "first_name": "Dontayvion",
-      "last_name": "Wicks",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v1lt8kpvkn0qw5elyaoz",
-      "team": "PHI",
-      "position": "WR",
-      "opponent": "vs SEA",
-      "kickoff": "Saturday 17:00 ET",
-      "score": 2.585,
-      "games_played": 13,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 5.3333,
-      "target_share": 0.1481,
-      "red_zone_targets_per_game": 0.6667,
-      "receptions_per_game": 3.1667,
-      "rec_yards_per_game": 47.3333,
-      "targets": 32,
-      "receptions": 19,
-      "red_zone_targets": 4
-    },
-    {
-      "rank": 60,
+      "rank": 51,
       "player_id": "00-0039410",
       "player_name": "R.Flournoy",
       "player_full_name": "Ryan Flournoy",
@@ -1565,32 +1338,7 @@
       "red_zone_targets": 15
     },
     {
-      "rank": 61,
-      "player_id": "00-0039880",
-      "player_name": "M.Washington",
-      "player_full_name": "Malik Washington",
-      "first_name": "Malik",
-      "last_name": "Washington",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uainpdjrwkwk9zjdxpem",
-      "team": "MIA",
-      "position": "WR",
-      "opponent": "@ GB",
-      "kickoff": "Sunday 13:00 ET",
-      "score": 2.545,
-      "games_played": 17,
-      "injury_flag": "",
-      "flags": [],
-      "targets_per_game": 5.3636,
-      "target_share": 0.1671,
-      "red_zone_targets_per_game": 0.3636,
-      "receptions_per_game": 3.7273,
-      "rec_yards_per_game": 40.2727,
-      "targets": 59,
-      "receptions": 41,
-      "red_zone_targets": 4
-    },
-    {
-      "rank": 62,
+      "rank": 52,
       "player_id": "00-0038994",
       "player_name": "J.Addison",
       "player_full_name": "Jordan Addison",
@@ -1615,7 +1363,7 @@
       "red_zone_targets": 4
     },
     {
-      "rank": 63,
+      "rank": 53,
       "player_id": "00-0041040",
       "player_name": "A.Williams",
       "player_full_name": "Antonio Williams",
@@ -1628,7 +1376,7 @@
       "kickoff": "Sunday 13:00 ET",
       "score": 2.414,
       "games_played": 11,
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [
         "rookie"
       ],
