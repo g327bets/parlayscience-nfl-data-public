@@ -15,7 +15,7 @@
     "completed_weeks": 14,
     "first_kickoff": "2026-12-17",
     "last_game": "2026-12-21",
-    "generated_at_et": "2026-12-18T00:06:18-05:00",
+    "generated_at_et": "2026-12-18T00:16:46-05:00",
     "label": "2026-week-15"
   },
   "method": {
@@ -32,7 +32,7 @@
         "pass_yards": "31 players priced across 6 books (BetMGM, BetRivers, DraftKings, FanDuel, Fanatics, bet365)",
         "rush_yards": "90 players priced across 8 books (BetMGM, BetRivers, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, bet365)",
         "rec_yards": "203 players priced across 8 books (BetMGM, BetRivers, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, bet365)",
-        "anytime_td": "489 players priced across 7 books (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, bet365)"
+        "anytime_td": "488 players priced across 7 books (BetMGM, Caesars, DraftKings, FanDuel, Fanatics, Hard Rock, bet365)"
       }
     },
     "odds": {
@@ -46,13 +46,13 @@
       "coverage": {
         "pass_yards": "27 players, 254 rungs, 254 priced (books open)",
         "rush_yards": "68 players, 602 rungs, 601 priced (books open)",
-        "rec_yards": "157 players, 1585 rungs, 1585 priced (books open)"
+        "rec_yards": "160 players, 1608 rungs, 1605 priced (books open)"
       },
       "note": "Coverage is partial and deepens as kickoff approaches. A player the exchange does not list falls back to the synthetic grid rather than being dropped."
     },
     "started_games_excluded": true,
     "started_games_note": "Week 1 opens on a Wednesday, so by the Sunday run the Wed/Thu/Sat props are already settled. Players whose kickoff has passed are excluded outright.",
-    "generated_at_et": "2026-12-18T00:06:49-05:00",
+    "generated_at_et": "2026-12-18T00:17:24-05:00",
     "p_target": {
       "pass_yards": 0.7,
       "rush_yards": 0.7,
