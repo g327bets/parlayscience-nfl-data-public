@@ -1,4 +1,4 @@
-Generated at 2026-12-18 10:13:53 EST
+Generated at 2026-12-19 11:59:42 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
@@ -13,7 +13,7 @@ Visual layout: TODO - not yet designed
 
 [FEATURED] CARD 1
 HERO: 0.75 Expected TD/Game
-PLAYER: Jahmyr Gibbs (DET) [Questionable]
+PLAYER: Jahmyr Gibbs (DET)
 MATCHUP: @ MIN (Sunday 20:20 ET)
 Support Stats:
   Inside 10 Opportunities: 31
@@ -40,7 +40,7 @@ Support Stats:
 
 [FEATURED] CARD 4
 HERO: 0.69 Expected TD/Game
-PLAYER: Josh Jacobs (GB) [Questionable]
+PLAYER: Josh Jacobs (GB)
 MATCHUP: vs MIA (Sunday 13:00 ET)
 Support Stats:
   Inside 10 Opportunities: 20
@@ -183,13 +183,13 @@ Support Stats:
   TDs (Last 10 Games): 6
 
 CARD 20 (alternate)
-HERO: 0.49 Expected TD/Game
-PLAYER: Bucky Irving (TB) [Questionable]
-MATCHUP: vs NO (Sunday 13:00 ET)
+HERO: 0.48 Expected TD/Game
+PLAYER: Tony Pollard (TEN)
+MATCHUP: vs IND (Sunday 13:00 ET)
 Support Stats:
-  Inside 10 Opportunities: 26
+  Inside 10 Opportunities: 21
   End Zone Targets: 0
-  TDs (Last 10 Games): 11
+  TDs (Last 10 Games): 9
 
 
 ═══════════════════════════════════════
@@ -199,7 +199,7 @@ Visual layout: TODO - not yet designed
 
 [FEATURED] CARD 1
 HERO: 26.3 Touches/Game
-PLAYER: Jahmyr Gibbs (DET) [Questionable]
+PLAYER: Jahmyr Gibbs (DET)
 MATCHUP: @ MIN (Sunday 20:20 ET)
 Support Stats:
   Carries/Game: 21.8
@@ -225,15 +225,6 @@ Support Stats:
   Snap Share: 74.9%
 
 [FEATURED] CARD 4
-HERO: 22.9 Touches/Game
-PLAYER: Chuba Hubbard (CAR)
-MATCHUP: vs CIN (Sunday 13:00 ET)
-Support Stats:
-  Carries/Game: 19.8
-  Targets/Game: 3.8
-  Snap Share: 81.2%
-
-CARD 5 (alternate)
 HERO: 21.5 Touches/Game
 PLAYER: Jonathan Taylor (IND)
 MATCHUP: @ TEN (Sunday 13:00 ET)
@@ -241,6 +232,15 @@ Support Stats:
   Carries/Game: 18.5
   Targets/Game: 4.1
   Snap Share: 77.0%
+
+CARD 5 (alternate)
+HERO: 22.9 Touches/Game
+PLAYER: Chuba Hubbard (CAR)
+MATCHUP: vs CIN (Sunday 13:00 ET)
+Support Stats:
+  Carries/Game: 19.8
+  Targets/Game: 3.8
+  Snap Share: 81.2%
 
 CARD 6 (alternate)
 HERO: 20.8 Touches/Game
@@ -252,15 +252,6 @@ Support Stats:
   Snap Share: 71.2%
 
 CARD 7 (alternate)
-HERO: 21.6 Touches/Game
-PLAYER: Bucky Irving (TB) [Questionable]
-MATCHUP: vs NO (Sunday 13:00 ET)
-Support Stats:
-  Carries/Game: 19.0
-  Targets/Game: 3.2
-  Snap Share: 66.2%
-
-CARD 8 (alternate)
 HERO: 20.4 Touches/Game
 PLAYER: Javonte Williams (DAL)
 MATCHUP: @ LA (Sunday 16:25 ET)
@@ -269,7 +260,7 @@ Support Stats:
   Targets/Game: 3.0
   Snap Share: 73.2%
 
-CARD 9 (alternate)
+CARD 8 (alternate)
 HERO: 17.7 Touches/Game
 PLAYER: Christian McCaffrey (SF)
 MATCHUP: @ LAC (Thursday 20:15 ET)
@@ -278,7 +269,7 @@ Support Stats:
   Targets/Game: 5.6
   Snap Share: 70.0%
 
-CARD 10 (alternate)
+CARD 9 (alternate)
 HERO: 17.2 Touches/Game
 PLAYER: Ashton Jeanty (LV)
 MATCHUP: vs DEN (Sunday 16:25 ET)
@@ -287,7 +278,7 @@ Support Stats:
   Targets/Game: 6.2
   Snap Share: 67.2%
 
-CARD 11 (alternate)
+CARD 10 (alternate)
 HERO: 17.3 Touches/Game
 PLAYER: Jaylen Warren (PIT)
 MATCHUP: vs BAL (Sunday 13:00 ET)
@@ -296,7 +287,7 @@ Support Stats:
   Targets/Game: 4.3
   Snap Share: 67.9%
 
-CARD 12 (alternate)
+CARD 11 (alternate)
 HERO: 18.5 Touches/Game
 PLAYER: D'Andre Swift (CHI)
 MATCHUP: @ BUF (Saturday 20:20 ET)
@@ -305,7 +296,7 @@ Support Stats:
   Targets/Game: 3.3
   Snap Share: 60.2%
 
-CARD 13 (alternate)
+CARD 12 (alternate)
 HERO: 22.3 Touches/Game
 PLAYER: James Cook (BUF)
 MATCHUP: vs CHI (Saturday 20:20 ET)
@@ -314,7 +305,7 @@ Support Stats:
   Targets/Game: 2.1
   Snap Share: 63.1%
 
-CARD 14 (alternate)
+CARD 13 (alternate)
 HERO: 18.1 Touches/Game
 PLAYER: Jonah Coleman (DEN) [rookie]
 MATCHUP: @ LV (Sunday 16:25 ET)
@@ -323,7 +314,7 @@ Support Stats:
   Targets/Game: 3.9
   Snap Share: 54.4%
 
-CARD 15 (alternate)
+CARD 14 (alternate)
 HERO: 16.4 Touches/Game
 PLAYER: Chase Brown (CIN)
 MATCHUP: @ CAR (Sunday 13:00 ET)
@@ -332,7 +323,7 @@ Support Stats:
   Targets/Game: 5.7
   Snap Share: 68.8%
 
-CARD 16 (alternate)
+CARD 15 (alternate)
 HERO: 17.8 Touches/Game
 PLAYER: Breece Hall (NYJ)
 MATCHUP: @ ARI (Sunday 16:05 ET)
@@ -341,14 +332,23 @@ Support Stats:
   Targets/Game: 3.8
   Snap Share: 51.9%
 
-CARD 17 (alternate)
+CARD 16 (alternate)
 HERO: 18.0 Touches/Game
-PLAYER: Josh Jacobs (GB) [Questionable]
+PLAYER: Josh Jacobs (GB)
 MATCHUP: vs MIA (Sunday 13:00 ET)
 Support Stats:
   Carries/Game: 14.6
   Targets/Game: 4.0
   Snap Share: 52.0%
+
+CARD 17 (alternate)
+HERO: 15.7 Touches/Game
+PLAYER: Kyren Williams (LA)
+MATCHUP: vs DAL (Sunday 16:25 ET)
+Support Stats:
+  Carries/Game: 12.4
+  Targets/Game: 4.5
+  Snap Share: 63.8%
 
 CARD 18 (alternate)
 HERO: 17.3 Touches/Game
@@ -360,15 +360,6 @@ Support Stats:
   Snap Share: 60.3%
 
 CARD 19 (alternate)
-HERO: 15.7 Touches/Game
-PLAYER: Kyren Williams (LA)
-MATCHUP: vs DAL (Sunday 16:25 ET)
-Support Stats:
-  Carries/Game: 12.4
-  Targets/Game: 4.5
-  Snap Share: 63.8%
-
-CARD 20 (alternate)
 HERO: 19.7 Touches/Game
 PLAYER: Derrick Henry (BAL)
 MATCHUP: @ PIT (Sunday 13:00 ET)
@@ -376,6 +367,15 @@ Support Stats:
   Carries/Game: 18.0
   Targets/Game: 2.2
   Snap Share: 54.9%
+
+CARD 20 (alternate)
+HERO: 18.2 Touches/Game
+PLAYER: Zach Charbonnet (SEA) [Questionable]
+MATCHUP: @ PHI (Saturday 17:00 ET)
+Support Stats:
+  Carries/Game: 16.3
+  Targets/Game: 2.2
+  Snap Share: 59.2%
 
 
 ═══════════════════════════════════════
@@ -502,7 +502,7 @@ Support Stats:
 
 CARD 14 (alternate)
 HERO: 8.2 Targets/Game
-PLAYER: Zay Flowers (BAL) [Questionable]
+PLAYER: Zay Flowers (BAL)
 MATCHUP: @ PIT (Sunday 13:00 ET)
 Support Stats:
   Target Share: 25.5%
