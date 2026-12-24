@@ -9,7 +9,7 @@
     "completed_weeks": 15,
     "first_kickoff": "2026-12-24",
     "last_game": "2026-12-28",
-    "generated_at_et": "2026-12-23T13:58:48-05:00",
+    "generated_at_et": "2026-12-24T13:42:59-05:00",
     "label": "2026-week-16"
   },
   "method": {
@@ -49,7 +49,7 @@
     }
   },
   "board_size": 20,
-  "total_eligible": 282,
+  "total_eligible": 280,
   "items": [
     {
       "rank": 1,
@@ -998,7 +998,7 @@
         "inside_10_carries": 0.4133,
         "inside_10_targets": 0.0471
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -1852,7 +1852,7 @@
         "inside_10_carries": 0.0173,
         "inside_10_targets": 0.1576
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -2913,6 +2913,56 @@
     },
     {
       "rank": 58,
+      "player_id": "00-0034981",
+      "player_name": "F.Moreau",
+      "player_full_name": "Foster Moreau",
+      "team": "HOU",
+      "position": "TE",
+      "opponent": "@ PHI",
+      "kickoff": "Thursday 20:15 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/strg9nzj8mw9xnzwbfcv",
+      "xtd_per_game": 0.3326,
+      "anytime_td_prob": 0.2829,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.143,
+        "recent_tds": 2
+      },
+      "games_scored_last_10": 2,
+      "display": {
+        "player_name": "F. MOREAU",
+        "hero": "28%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "2 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 3,
+      "end_zone_targets": 5,
+      "tds_last_10": 3,
+      "window_games": 10,
+      "inside_10_targets": 3,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 7,
+      "end_zone_targets_pg": 0.5271,
+      "inside_10_carries_pg": 0.0914,
+      "inside_10_targets_pg": 0.3403,
+      "xtd_contribution": {
+        "end_zone_targets": 0.2136,
+        "inside_10_carries": 0.0252,
+        "inside_10_targets": 0.0938
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 59,
       "player_id": "00-0040122",
       "player_name": "A.Jeanty",
       "player_full_name": "Ashton Jeanty",
@@ -2962,7 +3012,7 @@
       "flags": []
     },
     {
-      "rank": 59,
+      "rank": 60,
       "player_id": "00-0040870",
       "player_name": "J.Lane",
       "player_full_name": "Ja'Kobi Lane",
@@ -3012,56 +3062,6 @@
       "flags": [
         "rookie"
       ]
-    },
-    {
-      "rank": 60,
-      "player_id": "00-0034981",
-      "player_name": "F.Moreau",
-      "player_full_name": "Foster Moreau",
-      "team": "HOU",
-      "position": "TE",
-      "opponent": "@ PHI",
-      "kickoff": "Thursday 20:15 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/strg9nzj8mw9xnzwbfcv",
-      "xtd_per_game": 0.3326,
-      "anytime_td_prob": 0.2829,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.143,
-        "recent_tds": 2
-      },
-      "games_scored_last_10": 2,
-      "display": {
-        "player_name": "F. MOREAU",
-        "hero": "28%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "2 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 3,
-      "end_zone_targets": 5,
-      "tds_last_10": 3,
-      "window_games": 10,
-      "inside_10_targets": 3,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 7,
-      "end_zone_targets_pg": 0.5271,
-      "inside_10_carries_pg": 0.0914,
-      "inside_10_targets_pg": 0.3403,
-      "xtd_contribution": {
-        "end_zone_targets": 0.2136,
-        "inside_10_carries": 0.0252,
-        "inside_10_targets": 0.0938
-      },
-      "injury_flag": "",
-      "flags": []
     },
     {
       "rank": 61,
@@ -4164,7 +4164,7 @@
         "inside_10_carries": 0.0146,
         "inside_10_targets": 0.128
       },
-      "injury_flag": "Questionable",
+      "injury_flag": "",
       "flags": []
     },
     {
@@ -4314,7 +4314,7 @@
         "inside_10_carries": 0.2144,
         "inside_10_targets": 0.042
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -4364,7 +4364,7 @@
         "inside_10_carries": 0.2432,
         "inside_10_targets": 0.012
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -4873,6 +4873,56 @@
     },
     {
       "rank": 97,
+      "player_id": "00-0039849",
+      "player_name": "M.Harrison",
+      "player_full_name": "Marvin Harrison Jr.",
+      "team": "HOU",
+      "position": "WR",
+      "opponent": "@ PHI",
+      "kickoff": "Thursday 20:15 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",
+      "xtd_per_game": 0.2537,
+      "anytime_td_prob": 0.2241,
+      "trend": {
+        "direction": "down",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.0,
+        "earlier_chances_per_game": 0.286,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 4,
+      "display": {
+        "player_name": "M. HARRISON JR.",
+        "hero": "22%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "4 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "COOLING OFF",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 6,
+      "tds_last_10": 4,
+      "window_games": 10,
+      "inside_10_targets": 2,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 12,
+      "end_zone_targets_pg": 0.459,
+      "inside_10_carries_pg": 0.0628,
+      "inside_10_targets_pg": 0.1828,
+      "xtd_contribution": {
+        "end_zone_targets": 0.186,
+        "inside_10_carries": 0.0173,
+        "inside_10_targets": 0.0504
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 98,
       "player_id": "00-0041523",
       "player_name": "C.Douglas",
       "player_full_name": "Caleb Douglas",
@@ -4922,56 +4972,6 @@
       "flags": [
         "rookie"
       ]
-    },
-    {
-      "rank": 98,
-      "player_id": "00-0039849",
-      "player_name": "M.Harrison",
-      "player_full_name": "Marvin Harrison Jr.",
-      "team": "HOU",
-      "position": "WR",
-      "opponent": "@ PHI",
-      "kickoff": "Thursday 20:15 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hwpoo1icpnh8emjvqaii",
-      "xtd_per_game": 0.2537,
-      "anytime_td_prob": 0.2241,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.0,
-        "earlier_chances_per_game": 0.286,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 4,
-      "display": {
-        "player_name": "M. HARRISON JR.",
-        "hero": "22%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "4 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 6,
-      "tds_last_10": 4,
-      "window_games": 10,
-      "inside_10_targets": 2,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 12,
-      "end_zone_targets_pg": 0.459,
-      "inside_10_carries_pg": 0.0628,
-      "inside_10_targets_pg": 0.1828,
-      "xtd_contribution": {
-        "end_zone_targets": 0.186,
-        "inside_10_carries": 0.0173,
-        "inside_10_targets": 0.0504
-      },
-      "injury_flag": "",
-      "flags": []
     },
     {
       "rank": 99,
@@ -5125,56 +5125,6 @@
     },
     {
       "rank": 102,
-      "player_id": "00-0036894",
-      "player_name": "P.Freiermuth",
-      "player_full_name": "Pat Freiermuth",
-      "team": "PIT",
-      "position": "TE",
-      "opponent": "vs CAR",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyrdsypgggjshiaygkr7",
-      "xtd_per_game": 0.2499,
-      "anytime_td_prob": 0.2211,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.286,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 4,
-      "display": {
-        "player_name": "P. FREIERMUTH",
-        "hero": "22%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "4 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 4,
-      "end_zone_targets": 3,
-      "tds_last_10": 5,
-      "window_games": 10,
-      "inside_10_targets": 5,
-      "inside_10_carries": 1,
-      "goal_line_carries": 1,
-      "games_played": 15,
-      "end_zone_targets_pg": 0.3239,
-      "inside_10_carries_pg": 0.1093,
-      "inside_10_targets_pg": 0.321,
-      "xtd_contribution": {
-        "end_zone_targets": 0.1313,
-        "inside_10_carries": 0.0301,
-        "inside_10_targets": 0.0885
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 103,
       "player_id": "00-0040735",
       "player_name": "L.Burden",
       "player_full_name": "Luther Burden III",
@@ -5221,6 +5171,56 @@
         "inside_10_targets": 0.0885
       },
       "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 103,
+      "player_id": "00-0036894",
+      "player_name": "P.Freiermuth",
+      "player_full_name": "Pat Freiermuth",
+      "team": "PIT",
+      "position": "TE",
+      "opponent": "vs CAR",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pyrdsypgggjshiaygkr7",
+      "xtd_per_game": 0.2499,
+      "anytime_td_prob": 0.2211,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.286,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 4,
+      "display": {
+        "player_name": "P. FREIERMUTH",
+        "hero": "22%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "4 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 4,
+      "end_zone_targets": 3,
+      "tds_last_10": 5,
+      "window_games": 10,
+      "inside_10_targets": 5,
+      "inside_10_carries": 1,
+      "goal_line_carries": 1,
+      "games_played": 15,
+      "end_zone_targets_pg": 0.3239,
+      "inside_10_carries_pg": 0.1093,
+      "inside_10_targets_pg": 0.321,
+      "xtd_contribution": {
+        "end_zone_targets": 0.1313,
+        "inside_10_carries": 0.0301,
+        "inside_10_targets": 0.0885
+      },
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -5320,7 +5320,7 @@
         "inside_10_carries": 0.0154,
         "inside_10_targets": 0.0573
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -5622,7 +5622,7 @@
         "inside_10_carries": 0.0138,
         "inside_10_targets": 0.0905
       },
-      "injury_flag": "Questionable",
+      "injury_flag": "",
       "flags": []
     },
     {
@@ -5672,7 +5672,7 @@
         "inside_10_carries": 0.0231,
         "inside_10_targets": 0.086
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [
         "rookie"
       ]
@@ -5774,7 +5774,7 @@
         "inside_10_carries": 0.0132,
         "inside_10_targets": 0.0895
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
@@ -6378,61 +6378,11 @@
         "inside_10_carries": 0.0185,
         "inside_10_targets": 0.1003
       },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 127,
-      "player_id": "00-0034844",
-      "player_name": "S.Barkley",
-      "player_full_name": "Saquon Barkley",
-      "team": "PHI",
-      "position": "RB",
-      "opponent": "vs HOU",
-      "kickoff": "Thursday 20:15 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcayrzjpura2zydszonh",
-      "xtd_per_game": 0.2239,
-      "anytime_td_prob": 0.2006,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 1.286,
-        "recent_tds": 2
-      },
-      "games_scored_last_10": 5,
-      "display": {
-        "player_name": "S. BARKLEY",
-        "hero": "20%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "5 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 10,
-      "end_zone_targets": 0,
-      "tds_last_10": 6,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 10,
-      "goal_line_carries": 7,
-      "games_played": 16,
-      "end_zone_targets_pg": 0.0399,
-      "inside_10_carries_pg": 0.7169,
-      "inside_10_targets_pg": 0.0371,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0162,
-        "inside_10_carries": 0.1975,
-        "inside_10_targets": 0.0102
-      },
       "injury_flag": "Questionable",
       "flags": []
     },
     {
-      "rank": 128,
+      "rank": 127,
       "player_id": "00-0039410",
       "player_name": "R.Flournoy",
       "player_full_name": "Ryan Flournoy",
@@ -6482,7 +6432,7 @@
       "flags": []
     },
     {
-      "rank": 129,
+      "rank": 128,
       "player_id": "00-0039373",
       "player_name": "A.Estime",
       "player_full_name": "Audric Estime",
@@ -6532,7 +6482,7 @@
       "flags": []
     },
     {
-      "rank": 130,
+      "rank": 129,
       "player_id": "00-0037261",
       "player_name": "K.Shakir",
       "player_full_name": "Khalil Shakir",
@@ -6577,6 +6527,56 @@
         "end_zone_targets": 0.0856,
         "inside_10_carries": 0.0296,
         "inside_10_targets": 0.1048
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 130,
+      "player_id": "00-0036613",
+      "player_name": "J.Waddle",
+      "player_full_name": "Jaylen Waddle",
+      "team": "DEN",
+      "position": "WR",
+      "opponent": "vs BUF",
+      "kickoff": "Friday 16:30 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gkh7m1jedon9mwn5jlf1",
+      "xtd_per_game": 0.2191,
+      "anytime_td_prob": 0.1968,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.333,
+        "earlier_chances_per_game": 0.286,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 2,
+      "display": {
+        "player_name": "J. WADDLE",
+        "hero": "20%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "2 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 3,
+      "end_zone_targets": 5,
+      "tds_last_10": 2,
+      "window_games": 10,
+      "inside_10_targets": 4,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 16,
+      "end_zone_targets_pg": 0.3256,
+      "inside_10_carries_pg": 0.0502,
+      "inside_10_targets_pg": 0.2657,
+      "xtd_contribution": {
+        "end_zone_targets": 0.1319,
+        "inside_10_carries": 0.0138,
+        "inside_10_targets": 0.0733
       },
       "injury_flag": "",
       "flags": []
@@ -6633,56 +6633,6 @@
     },
     {
       "rank": 132,
-      "player_id": "00-0036613",
-      "player_name": "J.Waddle",
-      "player_full_name": "Jaylen Waddle",
-      "team": "DEN",
-      "position": "WR",
-      "opponent": "vs BUF",
-      "kickoff": "Friday 16:30 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gkh7m1jedon9mwn5jlf1",
-      "xtd_per_game": 0.2191,
-      "anytime_td_prob": 0.1968,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 0.286,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 2,
-      "display": {
-        "player_name": "J. WADDLE",
-        "hero": "20%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "2 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 3,
-      "end_zone_targets": 5,
-      "tds_last_10": 2,
-      "window_games": 10,
-      "inside_10_targets": 4,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 16,
-      "end_zone_targets_pg": 0.3256,
-      "inside_10_carries_pg": 0.0502,
-      "inside_10_targets_pg": 0.2657,
-      "xtd_contribution": {
-        "end_zone_targets": 0.1319,
-        "inside_10_carries": 0.0138,
-        "inside_10_targets": 0.0733
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 133,
       "player_id": "00-0038618",
       "player_name": "X.Hutchinson",
       "player_full_name": "Xavier Hutchinson",
@@ -6732,57 +6682,7 @@
       "flags": []
     },
     {
-      "rank": 134,
-      "player_id": "00-0040024",
-      "player_name": "D.Cooper",
-      "player_full_name": "Darius Cooper",
-      "team": "PHI",
-      "position": "WR",
-      "opponent": "vs HOU",
-      "kickoff": "Thursday 20:15 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pe71oe4eoyyfnq80fkxc",
-      "xtd_per_game": 0.2169,
-      "anytime_td_prob": 0.195,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.0,
-        "earlier_chances_per_game": 0.286,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 3,
-      "display": {
-        "player_name": "D. COOPER",
-        "hero": "20%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "3 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 3,
-      "tds_last_10": 4,
-      "window_games": 10,
-      "inside_10_targets": 3,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 11,
-      "end_zone_targets_pg": 0.3199,
-      "inside_10_carries_pg": 0.067,
-      "inside_10_targets_pg": 0.2495,
-      "xtd_contribution": {
-        "end_zone_targets": 0.1296,
-        "inside_10_carries": 0.0185,
-        "inside_10_targets": 0.0688
-      },
-      "injury_flag": "Questionable",
-      "flags": []
-    },
-    {
-      "rank": 135,
+      "rank": 133,
       "player_id": "00-0038555",
       "player_name": "T.Bigsby",
       "player_full_name": "Tank Bigsby",
@@ -6832,7 +6732,7 @@
       "flags": []
     },
     {
-      "rank": 136,
+      "rank": 134,
       "player_id": "00-0040172",
       "player_name": "J.Watkins",
       "player_full_name": "Jordan Watkins",
@@ -6884,7 +6784,7 @@
       ]
     },
     {
-      "rank": 137,
+      "rank": 135,
       "player_id": "00-0040878",
       "player_name": "M.Washington",
       "player_full_name": "Mike Washington Jr.",
@@ -6936,7 +6836,7 @@
       ]
     },
     {
-      "rank": 138,
+      "rank": 136,
       "player_id": "00-0041100",
       "player_name": "J.Cameron",
       "player_full_name": "Josh Cameron",
@@ -6988,7 +6888,7 @@
       ]
     },
     {
-      "rank": 139,
+      "rank": 137,
       "player_id": "00-0041040",
       "player_name": "A.Williams",
       "player_full_name": "Antonio Williams",
@@ -7040,7 +6940,7 @@
       ]
     },
     {
-      "rank": 140,
+      "rank": 138,
       "player_id": "00-0038621",
       "player_name": "D.Douglas",
       "player_full_name": "DeMario Douglas",
@@ -7086,11 +6986,11 @@
         "inside_10_carries": 0.0146,
         "inside_10_targets": 0.0419
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
-      "rank": 141,
+      "rank": 139,
       "player_id": "00-0034959",
       "player_name": "A.Beck",
       "player_full_name": "Andrew Beck",
@@ -7140,7 +7040,7 @@
       "flags": []
     },
     {
-      "rank": 142,
+      "rank": 140,
       "player_id": "00-0034383",
       "player_name": "D.Schultz",
       "player_full_name": "Dalton Schultz",
@@ -7190,7 +7090,7 @@
       "flags": []
     },
     {
-      "rank": 143,
+      "rank": 141,
       "player_id": "00-0033906",
       "player_name": "A.Kamara",
       "player_full_name": "Alvin Kamara",
@@ -7240,7 +7140,7 @@
       "flags": []
     },
     {
-      "rank": 144,
+      "rank": 142,
       "player_id": "00-0038933",
       "player_name": "D.Kincaid",
       "player_full_name": "Dalton Kincaid",
@@ -7290,7 +7190,7 @@
       "flags": []
     },
     {
-      "rank": 145,
+      "rank": 143,
       "player_id": "00-0040189",
       "player_name": "O.Gadsden",
       "player_full_name": "Oronde Gadsden II",
@@ -7340,57 +7240,7 @@
       "flags": []
     },
     {
-      "rank": 146,
-      "player_id": "00-0036442",
-      "player_name": "J.Burrow",
-      "player_full_name": "Joe Burrow",
-      "team": "CIN",
-      "position": "QB",
-      "opponent": "@ IND",
-      "kickoff": "Saturday 16:30 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
-      "xtd_per_game": 0.1978,
-      "anytime_td_prob": 0.1795,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 1.0,
-        "earlier_chances_per_game": 0.857,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 4,
-      "display": {
-        "player_name": "J. BURROW",
-        "hero": "18%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "4 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 9,
-      "end_zone_targets": 0,
-      "tds_last_10": 4,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 10,
-      "goal_line_carries": 7,
-      "games_played": 14,
-      "end_zone_targets_pg": 0.0444,
-      "inside_10_carries_pg": 0.6114,
-      "inside_10_targets_pg": 0.0413,
-      "xtd_contribution": {
-        "end_zone_targets": 0.018,
-        "inside_10_carries": 0.1684,
-        "inside_10_targets": 0.0114
-      },
-      "injury_flag": "Questionable",
-      "flags": []
-    },
-    {
-      "rank": 147,
+      "rank": 144,
       "player_id": "00-0040676",
       "player_name": "C.Ward",
       "player_full_name": "Cam Ward",
@@ -7440,7 +7290,57 @@
       "flags": []
     },
     {
-      "rank": 148,
+      "rank": 145,
+      "player_id": "00-0036442",
+      "player_name": "J.Burrow",
+      "player_full_name": "Joe Burrow",
+      "team": "CIN",
+      "position": "QB",
+      "opponent": "@ IND",
+      "kickoff": "Saturday 16:30 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
+      "xtd_per_game": 0.1978,
+      "anytime_td_prob": 0.1795,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 1.0,
+        "earlier_chances_per_game": 0.857,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 4,
+      "display": {
+        "player_name": "J. BURROW",
+        "hero": "18%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "4 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 9,
+      "end_zone_targets": 0,
+      "tds_last_10": 4,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 10,
+      "goal_line_carries": 7,
+      "games_played": 14,
+      "end_zone_targets_pg": 0.0444,
+      "inside_10_carries_pg": 0.6114,
+      "inside_10_targets_pg": 0.0413,
+      "xtd_contribution": {
+        "end_zone_targets": 0.018,
+        "inside_10_carries": 0.1684,
+        "inside_10_targets": 0.0114
+      },
+      "injury_flag": "Questionable",
+      "flags": []
+    },
+    {
+      "rank": 146,
       "player_id": "00-0041029",
       "player_name": "J.Tyson",
       "player_full_name": "Jordyn Tyson",
@@ -7486,13 +7386,13 @@
         "inside_10_carries": 0.0252,
         "inside_10_targets": 0.0688
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [
         "rookie"
       ]
     },
     {
-      "rank": 149,
+      "rank": 147,
       "player_id": "00-0041069",
       "player_name": "C.Young",
       "player_full_name": "Colbie Young",
@@ -7544,7 +7444,7 @@
       ]
     },
     {
-      "rank": 150,
+      "rank": 148,
       "player_id": "00-0039894",
       "player_name": "X.Worthy",
       "player_full_name": "Xavier Worthy",
@@ -7594,7 +7494,7 @@
       "flags": []
     },
     {
-      "rank": 151,
+      "rank": 149,
       "player_id": "00-0037239",
       "player_name": "C.Olave",
       "player_full_name": "Chris Olave",
@@ -7644,7 +7544,7 @@
       "flags": []
     },
     {
-      "rank": 152,
+      "rank": 150,
       "player_id": "00-0030506",
       "player_name": "T.Kelce",
       "player_full_name": "Travis Kelce",
@@ -7694,7 +7594,7 @@
       "flags": []
     },
     {
-      "rank": 153,
+      "rank": 151,
       "player_id": "00-0040142",
       "player_name": "K.Johnson",
       "player_full_name": "Kaleb Johnson",
@@ -7744,7 +7644,7 @@
       "flags": []
     },
     {
-      "rank": 154,
+      "rank": 152,
       "player_id": "00-0041529",
       "player_name": "K.Coleman",
       "player_full_name": "Kevin Coleman Jr.",
@@ -7796,7 +7696,7 @@
       ]
     },
     {
-      "rank": 155,
+      "rank": 153,
       "player_id": "00-0040128",
       "player_name": "T.Warren",
       "player_full_name": "Tyler Warren",
@@ -7846,7 +7746,7 @@
       "flags": []
     },
     {
-      "rank": 156,
+      "rank": 154,
       "player_id": "00-0039041",
       "player_name": "E.Higgins",
       "player_full_name": "Elijah Higgins",
@@ -7896,7 +7796,7 @@
       "flags": []
     },
     {
-      "rank": 157,
+      "rank": 155,
       "player_id": "00-0039359",
       "player_name": "C.Stover",
       "player_full_name": "Cade Stover",
@@ -7946,7 +7846,7 @@
       "flags": []
     },
     {
-      "rank": 158,
+      "rank": 156,
       "player_id": "00-0039376",
       "player_name": "S.Rattler",
       "player_full_name": "Spencer Rattler",
@@ -7996,57 +7896,7 @@
       "flags": []
     },
     {
-      "rank": 159,
-      "player_id": "00-0033090",
-      "player_name": "H.Henry",
-      "player_full_name": "Hunter Henry",
-      "team": "NE",
-      "position": "TE",
-      "opponent": "@ NYJ",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hfbzcsv4v7fdpohl42mk",
-      "xtd_per_game": 0.1884,
-      "anytime_td_prob": 0.1717,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.429,
-        "recent_tds": 2
-      },
-      "games_scored_last_10": 4,
-      "display": {
-        "player_name": "H. HENRY",
-        "hero": "17%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "4 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 5,
-      "end_zone_targets": 3,
-      "tds_last_10": 4,
-      "window_games": 10,
-      "inside_10_targets": 5,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 17,
-      "end_zone_targets_pg": 0.2115,
-      "inside_10_carries_pg": 0.0479,
-      "inside_10_targets_pg": 0.3244,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0857,
-        "inside_10_carries": 0.0132,
-        "inside_10_targets": 0.0895
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 160,
+      "rank": 157,
       "player_id": "00-0034753",
       "player_name": "M.Andrews",
       "player_full_name": "Mark Andrews",
@@ -8096,7 +7946,57 @@
       "flags": []
     },
     {
-      "rank": 161,
+      "rank": 158,
+      "player_id": "00-0033090",
+      "player_name": "H.Henry",
+      "player_full_name": "Hunter Henry",
+      "team": "NE",
+      "position": "TE",
+      "opponent": "@ NYJ",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hfbzcsv4v7fdpohl42mk",
+      "xtd_per_game": 0.1884,
+      "anytime_td_prob": 0.1717,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.429,
+        "recent_tds": 2
+      },
+      "games_scored_last_10": 4,
+      "display": {
+        "player_name": "H. HENRY",
+        "hero": "17%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "4 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 5,
+      "end_zone_targets": 3,
+      "tds_last_10": 4,
+      "window_games": 10,
+      "inside_10_targets": 5,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 17,
+      "end_zone_targets_pg": 0.2115,
+      "inside_10_carries_pg": 0.0479,
+      "inside_10_targets_pg": 0.3244,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0857,
+        "inside_10_carries": 0.0132,
+        "inside_10_targets": 0.0895
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 159,
       "player_id": "00-0040277",
       "player_name": "J.Walker",
       "player_full_name": "Jahdae Walker",
@@ -8148,7 +8048,7 @@
       ]
     },
     {
-      "rank": 162,
+      "rank": 160,
       "player_id": "00-0033110",
       "player_name": "T.Higbee",
       "player_full_name": "Tyler Higbee",
@@ -8198,7 +8098,7 @@
       "flags": []
     },
     {
-      "rank": 163,
+      "rank": 161,
       "player_id": "00-0037252",
       "player_name": "G.Dulcich",
       "player_full_name": "Greg Dulcich",
@@ -8248,7 +8148,7 @@
       "flags": []
     },
     {
-      "rank": 164,
+      "rank": 162,
       "player_id": "00-0041052",
       "player_name": "K.Black",
       "player_full_name": "Kaelon Black",
@@ -8300,57 +8200,7 @@
       ]
     },
     {
-      "rank": 165,
-      "player_id": "00-0039746",
-      "player_name": "W.Shipley",
-      "player_full_name": "Will Shipley",
-      "team": "PHI",
-      "position": "RB",
-      "opponent": "vs HOU",
-      "kickoff": "Thursday 20:15 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pvpaepncsdfgzdubkuhg",
-      "xtd_per_game": 0.1819,
-      "anytime_td_prob": 0.1663,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 0.571,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 1,
-      "display": {
-        "player_name": "W. SHIPLEY",
-        "hero": "17%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "1 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 5,
-      "end_zone_targets": 0,
-      "tds_last_10": 1,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 5,
-      "goal_line_carries": 2,
-      "games_played": 8,
-      "end_zone_targets_pg": 0.0665,
-      "inside_10_carries_pg": 0.5004,
-      "inside_10_targets_pg": 0.0619,
-      "xtd_contribution": {
-        "end_zone_targets": 0.027,
-        "inside_10_carries": 0.1379,
-        "inside_10_targets": 0.0171
-      },
-      "injury_flag": "Questionable",
-      "flags": []
-    },
-    {
-      "rank": 166,
+      "rank": 163,
       "player_id": "00-0030279",
       "player_name": "K.Allen",
       "player_full_name": "Keenan Allen",
@@ -8400,7 +8250,7 @@
       "flags": []
     },
     {
-      "rank": 167,
+      "rank": 164,
       "player_id": "00-0041503",
       "player_name": "N.Boerkircher",
       "player_full_name": "Nate Boerkircher",
@@ -8452,7 +8302,7 @@
       ]
     },
     {
-      "rank": 168,
+      "rank": 165,
       "player_id": "00-0036628",
       "player_name": "J.Bates",
       "player_full_name": "John Bates",
@@ -8502,7 +8352,7 @@
       "flags": []
     },
     {
-      "rank": 169,
+      "rank": 166,
       "player_id": "00-0041489",
       "player_name": "G.Bernard",
       "player_full_name": "Germie Bernard",
@@ -8554,7 +8404,7 @@
       ]
     },
     {
-      "rank": 170,
+      "rank": 167,
       "player_id": "00-0038090",
       "player_name": "S.Moore",
       "player_full_name": "Skyy Moore",
@@ -8604,7 +8454,7 @@
       "flags": []
     },
     {
-      "rank": 171,
+      "rank": 168,
       "player_id": "00-0040563",
       "player_name": "E.Chism",
       "player_full_name": "Efton Chism III",
@@ -8656,7 +8506,7 @@
       ]
     },
     {
-      "rank": 172,
+      "rank": 169,
       "player_id": "00-0041032",
       "player_name": "K.Sadiq",
       "player_full_name": "Kenyon Sadiq",
@@ -8708,7 +8558,7 @@
       ]
     },
     {
-      "rank": 173,
+      "rank": 170,
       "player_id": "00-0038997",
       "player_name": "J.Downs",
       "player_full_name": "Josh Downs",
@@ -8758,7 +8608,7 @@
       "flags": []
     },
     {
-      "rank": 174,
+      "rank": 171,
       "player_id": "00-0040736",
       "player_name": "M.Taylor",
       "player_full_name": "Mason Taylor",
@@ -8808,7 +8658,7 @@
       "flags": []
     },
     {
-      "rank": 175,
+      "rank": 172,
       "player_id": "00-0038409",
       "player_name": "L.Nichols",
       "player_full_name": "Lew Nichols III",
@@ -8860,7 +8710,7 @@
       ]
     },
     {
-      "rank": 176,
+      "rank": 173,
       "player_id": "00-0030061",
       "player_name": "Z.Ertz",
       "player_full_name": "Zach Ertz",
@@ -8910,7 +8760,7 @@
       "flags": []
     },
     {
-      "rank": 177,
+      "rank": 174,
       "player_id": "00-0037746",
       "player_name": "Br.Robinson",
       "player_full_name": "Brian Robinson",
@@ -8960,7 +8810,7 @@
       "flags": []
     },
     {
-      "rank": 178,
+      "rank": 175,
       "player_id": "00-0037228",
       "player_name": "J.Warren",
       "player_full_name": "Jaylen Warren",
@@ -9010,7 +8860,7 @@
       "flags": []
     },
     {
-      "rank": 179,
+      "rank": 176,
       "player_id": "00-0033881",
       "player_name": "E.Engram",
       "player_full_name": "Evan Engram",
@@ -9060,7 +8910,7 @@
       "flags": []
     },
     {
-      "rank": 180,
+      "rank": 177,
       "player_id": "00-0037666",
       "player_name": "J.Tolbert",
       "player_full_name": "Jalen Tolbert",
@@ -9110,7 +8960,7 @@
       "flags": []
     },
     {
-      "rank": 181,
+      "rank": 178,
       "player_id": "00-0035228",
       "player_name": "K.Murray",
       "player_full_name": "Kyler Murray",
@@ -9160,7 +9010,7 @@
       "flags": []
     },
     {
-      "rank": 182,
+      "rank": 179,
       "player_id": "00-0035719",
       "player_name": "D.Samuel",
       "player_full_name": "Deebo Samuel Sr.",
@@ -9210,7 +9060,7 @@
       "flags": []
     },
     {
-      "rank": 183,
+      "rank": 180,
       "player_id": "00-0039918",
       "player_name": "C.Williams",
       "player_full_name": "Caleb Williams",
@@ -9260,7 +9110,7 @@
       "flags": []
     },
     {
-      "rank": 184,
+      "rank": 181,
       "player_id": "00-0036139",
       "player_name": "R.Dowdle",
       "player_full_name": "Rico Dowdle",
@@ -9310,7 +9160,7 @@
       "flags": []
     },
     {
-      "rank": 185,
+      "rank": 182,
       "player_id": "00-0040466",
       "player_name": "R.Sanders",
       "player_full_name": "Raheim Sanders",
@@ -9360,7 +9210,7 @@
       "flags": []
     },
     {
-      "rank": 186,
+      "rank": 183,
       "player_id": "00-0032951",
       "player_name": "L.Treadwell",
       "player_full_name": "Laquon Treadwell",
@@ -9412,7 +9262,7 @@
       ]
     },
     {
-      "rank": 187,
+      "rank": 184,
       "player_id": "00-0041067",
       "player_name": "B.Lance",
       "player_full_name": "Bryce Lance",
@@ -9464,7 +9314,7 @@
       ]
     },
     {
-      "rank": 188,
+      "rank": 185,
       "player_id": "00-0038359",
       "player_name": "X.Smith",
       "player_full_name": "Xavier Smith",
@@ -9514,7 +9364,7 @@
       "flags": []
     },
     {
-      "rank": 189,
+      "rank": 186,
       "player_id": "00-0033699",
       "player_name": "A.Ekeler",
       "player_full_name": "Austin Ekeler",
@@ -9566,7 +9416,7 @@
       ]
     },
     {
-      "rank": 190,
+      "rank": 187,
       "player_id": "00-0031503",
       "player_name": "J.Winston",
       "player_full_name": "Jameis Winston",
@@ -9618,7 +9468,7 @@
       ]
     },
     {
-      "rank": 191,
+      "rank": 188,
       "player_id": "00-0037834",
       "player_name": "B.Purdy",
       "player_full_name": "Brock Purdy",
@@ -9668,7 +9518,7 @@
       "flags": []
     },
     {
-      "rank": 192,
+      "rank": 189,
       "player_id": "00-0037614",
       "player_name": "J.Metchie",
       "player_full_name": "John Metchie III",
@@ -9718,7 +9568,7 @@
       "flags": []
     },
     {
-      "rank": 193,
+      "rank": 190,
       "player_id": "00-0037805",
       "player_name": "J.Ruckert",
       "player_full_name": "Jeremy Ruckert",
@@ -9764,11 +9614,11 @@
         "inside_10_carries": 0.0163,
         "inside_10_targets": 0.0542
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
-      "rank": 194,
+      "rank": 191,
       "player_id": "00-0039384",
       "player_name": "T.Tracy",
       "player_full_name": "Tyrone Tracy Jr.",
@@ -9818,7 +9668,7 @@
       "flags": []
     },
     {
-      "rank": 195,
+      "rank": 192,
       "player_id": "00-0039732",
       "player_name": "B.Nix",
       "player_full_name": "Bo Nix",
@@ -9868,7 +9718,7 @@
       "flags": []
     },
     {
-      "rank": 196,
+      "rank": 193,
       "player_id": "00-0035250",
       "player_name": "D.Singletary",
       "player_full_name": "Devin Singletary",
@@ -9918,7 +9768,7 @@
       "flags": []
     },
     {
-      "rank": 197,
+      "rank": 194,
       "player_id": "00-0040782",
       "player_name": "I.Bond",
       "player_full_name": "Isaiah Bond",
@@ -9968,7 +9818,7 @@
       "flags": []
     },
     {
-      "rank": 198,
+      "rank": 195,
       "player_id": "00-0041116",
       "player_name": "J.Endries",
       "player_full_name": "Jack Endries",
@@ -10020,7 +9870,7 @@
       ]
     },
     {
-      "rank": 199,
+      "rank": 196,
       "player_id": "00-0041125",
       "player_name": "S.McGowan",
       "player_full_name": "Seth McGowan",
@@ -10072,7 +9922,7 @@
       ]
     },
     {
-      "rank": 200,
+      "rank": 197,
       "player_id": "00-0038685",
       "player_name": "C.Brooks",
       "player_full_name": "Chris Brooks",
@@ -10122,7 +9972,7 @@
       "flags": []
     },
     {
-      "rank": 201,
+      "rank": 198,
       "player_id": "00-0033119",
       "player_name": "J.Brissett",
       "player_full_name": "Jacoby Brissett",
@@ -10172,7 +10022,7 @@
       "flags": []
     },
     {
-      "rank": 202,
+      "rank": 199,
       "player_id": "00-0039067",
       "player_name": "R.Rice",
       "player_full_name": "Rashee Rice",
@@ -10222,7 +10072,7 @@
       "flags": []
     },
     {
-      "rank": 203,
+      "rank": 200,
       "player_id": "00-0038935",
       "player_name": "B.Strange",
       "player_full_name": "Brenton Strange",
@@ -10272,7 +10122,7 @@
       "flags": []
     },
     {
-      "rank": 204,
+      "rank": 201,
       "player_id": "00-0038544",
       "player_name": "Q.Johnston",
       "player_full_name": "Quentin Johnston",
@@ -10322,7 +10172,7 @@
       "flags": []
     },
     {
-      "rank": 205,
+      "rank": 202,
       "player_id": "00-0036309",
       "player_name": "D.Mooney",
       "player_full_name": "Darnell Mooney",
@@ -10372,7 +10222,7 @@
       "flags": []
     },
     {
-      "rank": 206,
+      "rank": 203,
       "player_id": "00-0036727",
       "player_name": "A.Prentice",
       "player_full_name": "Adam Prentice",
@@ -10422,7 +10272,7 @@
       "flags": []
     },
     {
-      "rank": 207,
+      "rank": 204,
       "player_id": "00-0032104",
       "player_name": "A.Abdullah",
       "player_full_name": "Ameer Abdullah",
@@ -10472,7 +10322,7 @@
       "flags": []
     },
     {
-      "rank": 208,
+      "rank": 205,
       "player_id": "00-0038608",
       "player_name": "K.Boutte",
       "player_full_name": "Kayshon Boutte",
@@ -10522,7 +10372,7 @@
       "flags": []
     },
     {
-      "rank": 209,
+      "rank": 206,
       "player_id": "00-0041013",
       "player_name": "E.Johnson",
       "player_full_name": "Emmett Johnson",
@@ -10574,7 +10424,7 @@
       ]
     },
     {
-      "rank": 210,
+      "rank": 207,
       "player_id": "00-0040644",
       "player_name": "T.Etienne",
       "player_full_name": "Trevor Etienne",
@@ -10624,7 +10474,7 @@
       "flags": []
     },
     {
-      "rank": 211,
+      "rank": 208,
       "player_id": "00-0041562",
       "player_name": "F.Mendoza",
       "player_full_name": "Fernando Mendoza",
@@ -10676,7 +10526,7 @@
       ]
     },
     {
-      "rank": 212,
+      "rank": 209,
       "player_id": "00-0036244",
       "player_name": "C.Parkinson",
       "player_full_name": "Colby Parkinson",
@@ -10726,7 +10576,7 @@
       "flags": []
     },
     {
-      "rank": 213,
+      "rank": 210,
       "player_id": "00-0035537",
       "player_name": "T.Johnson",
       "player_full_name": "Ty Johnson",
@@ -10776,7 +10626,7 @@
       "flags": []
     },
     {
-      "rank": 214,
+      "rank": 211,
       "player_id": "00-0034855",
       "player_name": "B.Mayfield",
       "player_full_name": "Baker Mayfield",
@@ -10826,7 +10676,7 @@
       "flags": []
     },
     {
-      "rank": 215,
+      "rank": 212,
       "player_id": "00-0036264",
       "player_name": "J.Love",
       "player_full_name": "Jordan Love",
@@ -10876,7 +10726,7 @@
       "flags": []
     },
     {
-      "rank": 216,
+      "rank": 213,
       "player_id": "00-0038994",
       "player_name": "J.Addison",
       "player_full_name": "Jordan Addison",
@@ -10926,7 +10776,7 @@
       "flags": []
     },
     {
-      "rank": 217,
+      "rank": 214,
       "player_id": "00-0037545",
       "player_name": "R.Shaheed",
       "player_full_name": "Rashid Shaheed",
@@ -10976,7 +10826,7 @@
       "flags": []
     },
     {
-      "rank": 218,
+      "rank": 215,
       "player_id": "00-0041044",
       "player_name": "Z.Branch",
       "player_full_name": "Zachariah Branch",
@@ -11028,7 +10878,7 @@
       ]
     },
     {
-      "rank": 219,
+      "rank": 216,
       "player_id": "00-0038128",
       "player_name": "M.Willis",
       "player_full_name": "Malik Willis",
@@ -11078,7 +10928,7 @@
       "flags": []
     },
     {
-      "rank": 220,
+      "rank": 217,
       "player_id": "00-0040648",
       "player_name": "T.Horton",
       "player_full_name": "Tory Horton",
@@ -11128,7 +10978,7 @@
       "flags": []
     },
     {
-      "rank": 221,
+      "rank": 218,
       "player_id": "00-0037594",
       "player_name": "J.Chestnut",
       "player_full_name": "Julius Chestnut",
@@ -11180,7 +11030,7 @@
       ]
     },
     {
-      "rank": 222,
+      "rank": 219,
       "player_id": "00-0036407",
       "player_name": "J.Jeudy",
       "player_full_name": "Jerry Jeudy",
@@ -11230,7 +11080,7 @@
       "flags": []
     },
     {
-      "rank": 223,
+      "rank": 220,
       "player_id": "00-0036887",
       "player_name": "L.Farrell",
       "player_full_name": "Luke Farrell",
@@ -11280,7 +11130,7 @@
       "flags": []
     },
     {
-      "rank": 224,
+      "rank": 221,
       "player_id": "00-0040187",
       "player_name": "M.Evans",
       "player_full_name": "Mitchell Evans",
@@ -11330,7 +11180,7 @@
       "flags": []
     },
     {
-      "rank": 225,
+      "rank": 222,
       "player_id": "00-0040590",
       "player_name": "K.Mumpfield",
       "player_full_name": "Konata Mumpfield",
@@ -11380,7 +11230,7 @@
       "flags": []
     },
     {
-      "rank": 226,
+      "rank": 223,
       "player_id": "00-0034975",
       "player_name": "J.Hill",
       "player_full_name": "Justice Hill",
@@ -11430,7 +11280,7 @@
       "flags": []
     },
     {
-      "rank": 227,
+      "rank": 224,
       "player_id": "00-0038046",
       "player_name": "C.Kolar",
       "player_full_name": "Charlie Kolar",
@@ -11480,7 +11330,7 @@
       "flags": []
     },
     {
-      "rank": 228,
+      "rank": 225,
       "player_id": "00-0036252",
       "player_name": "M.Pittman",
       "player_full_name": "Michael Pittman",
@@ -11530,7 +11380,7 @@
       "flags": []
     },
     {
-      "rank": 229,
+      "rank": 226,
       "player_id": "00-0039923",
       "player_name": "J.McCarthy",
       "player_full_name": "J.J. McCarthy",
@@ -11580,7 +11430,7 @@
       "flags": []
     },
     {
-      "rank": 230,
+      "rank": 227,
       "player_id": "00-0041096",
       "player_name": "K.Allen",
       "player_full_name": "Kaytron Allen",
@@ -11632,7 +11482,7 @@
       ]
     },
     {
-      "rank": 231,
+      "rank": 228,
       "player_id": "00-0037809",
       "player_name": "C.Okonkwo",
       "player_full_name": "Chig Okonkwo",
@@ -11682,7 +11532,7 @@
       "flags": []
     },
     {
-      "rank": 232,
+      "rank": 229,
       "player_id": "00-0040727",
       "player_name": "T.Harris",
       "player_full_name": "Tre Harris",
@@ -11732,7 +11582,7 @@
       "flags": []
     },
     {
-      "rank": 233,
+      "rank": 230,
       "player_id": "00-0037085",
       "player_name": "T.Badie",
       "player_full_name": "Tyler Badie",
@@ -11782,7 +11632,7 @@
       "flags": []
     },
     {
-      "rank": 234,
+      "rank": 231,
       "player_id": "00-0039150",
       "player_name": "B.Young",
       "player_full_name": "Bryce Young",
@@ -11832,7 +11682,7 @@
       "flags": []
     },
     {
-      "rank": 235,
+      "rank": 232,
       "player_id": "00-0039868",
       "player_name": "T.Franklin",
       "player_full_name": "Troy Franklin",
@@ -11882,7 +11732,7 @@
       "flags": []
     },
     {
-      "rank": 236,
+      "rank": 233,
       "player_id": "00-0036429",
       "player_name": "C.Woerner",
       "player_full_name": "Charlie Woerner",
@@ -11932,7 +11782,7 @@
       "flags": []
     },
     {
-      "rank": 237,
+      "rank": 234,
       "player_id": "00-0033921",
       "player_name": "C.Godwin",
       "player_full_name": "Chris Godwin Jr.",
@@ -11982,7 +11832,7 @@
       "flags": []
     },
     {
-      "rank": 238,
+      "rank": 235,
       "player_id": "00-0038454",
       "player_name": "K.Mitchell",
       "player_full_name": "Keaton Mitchell",
@@ -12032,7 +11882,7 @@
       "flags": []
     },
     {
-      "rank": 239,
+      "rank": 236,
       "player_id": "00-0039910",
       "player_name": "J.Daniels",
       "player_full_name": "Jayden Daniels",
@@ -12082,7 +11932,7 @@
       "flags": []
     },
     {
-      "rank": 240,
+      "rank": 237,
       "player_id": "00-0039874",
       "player_name": "J.Wright",
       "player_full_name": "Jaylen Wright",
@@ -12132,7 +11982,7 @@
       "flags": []
     },
     {
-      "rank": 241,
+      "rank": 238,
       "player_id": "00-0029604",
       "player_name": "K.Cousins",
       "player_full_name": "Kirk Cousins",
@@ -12182,7 +12032,7 @@
       "flags": []
     },
     {
-      "rank": 242,
+      "rank": 239,
       "player_id": "00-0040179",
       "player_name": "D.Giddens",
       "player_full_name": "DJ Giddens",
@@ -12232,7 +12082,7 @@
       "flags": []
     },
     {
-      "rank": 243,
+      "rank": 240,
       "player_id": "00-0032392",
       "player_name": "A.Hooper",
       "player_full_name": "Austin Hooper",
@@ -12282,7 +12132,7 @@
       "flags": []
     },
     {
-      "rank": 244,
+      "rank": 241,
       "player_id": "00-0039064",
       "player_name": "Z.Flowers",
       "player_full_name": "Zay Flowers",
@@ -12332,7 +12182,7 @@
       "flags": []
     },
     {
-      "rank": 245,
+      "rank": 242,
       "player_id": "00-0040162",
       "player_name": "D.Sampson",
       "player_full_name": "Dylan Sampson",
@@ -12382,7 +12232,57 @@
       "flags": []
     },
     {
-      "rank": 246,
+      "rank": 243,
+      "player_id": "00-0039391",
+      "player_name": "K.Vidal",
+      "player_full_name": "Kimani Vidal",
+      "team": "LAC",
+      "position": "RB",
+      "opponent": "@ MIA",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqdctdun0bv60d5ziwtl",
+      "xtd_per_game": 0.0963,
+      "anytime_td_prob": 0.0918,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.333,
+        "earlier_chances_per_game": 0.143,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 2,
+      "display": {
+        "player_name": "K. VIDAL",
+        "hero": "9%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "2 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 0,
+      "tds_last_10": 2,
+      "window_games": 10,
+      "inside_10_targets": 1,
+      "inside_10_carries": 1,
+      "goal_line_carries": 0,
+      "games_played": 12,
+      "end_zone_targets_pg": 0.0499,
+      "inside_10_carries_pg": 0.1461,
+      "inside_10_targets_pg": 0.1297,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0202,
+        "inside_10_carries": 0.0403,
+        "inside_10_targets": 0.0358
+      },
+      "injury_flag": "Questionable",
+      "flags": []
+    },
+    {
+      "rank": 244,
       "player_id": "00-0033106",
       "player_name": "J.Goff",
       "player_full_name": "Jared Goff",
@@ -12432,7 +12332,7 @@
       "flags": []
     },
     {
-      "rank": 247,
+      "rank": 245,
       "player_id": "00-0040556",
       "player_name": "C.Kiner",
       "player_full_name": "Corey Kiner",
@@ -12482,7 +12382,7 @@
       "flags": []
     },
     {
-      "rank": 248,
+      "rank": 246,
       "player_id": "00-0039847",
       "player_name": "T.Johnson",
       "player_full_name": "Theo Johnson",
@@ -12532,7 +12432,7 @@
       "flags": []
     },
     {
-      "rank": 249,
+      "rank": 247,
       "player_id": "00-0041547",
       "player_name": "K.Concepcion",
       "player_full_name": "KC Concepcion",
@@ -12578,13 +12478,13 @@
         "inside_10_carries": 0.046,
         "inside_10_targets": 0.0267
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [
         "rookie"
       ]
     },
     {
-      "rank": 250,
+      "rank": 248,
       "player_id": "00-0038115",
       "player_name": "D.Bellinger",
       "player_full_name": "Daniel Bellinger",
@@ -12634,7 +12534,7 @@
       "flags": []
     },
     {
-      "rank": 251,
+      "rank": 249,
       "player_id": "00-0038738",
       "player_name": "H.Luepke",
       "player_full_name": "Hunter Luepke",
@@ -12684,7 +12584,7 @@
       "flags": []
     },
     {
-      "rank": 252,
+      "rank": 250,
       "player_id": "00-0036754",
       "player_name": "B.Wright",
       "player_full_name": "Brock Wright",
@@ -12734,7 +12634,7 @@
       "flags": []
     },
     {
-      "rank": 253,
+      "rank": 251,
       "player_id": "00-0036971",
       "player_name": "T.Lawrence",
       "player_full_name": "Trevor Lawrence",
@@ -12784,7 +12684,7 @@
       "flags": []
     },
     {
-      "rank": 254,
+      "rank": 252,
       "player_id": "00-0040194",
       "player_name": "J.Hawes",
       "player_full_name": "Jackson Hawes",
@@ -12834,57 +12734,7 @@
       "flags": []
     },
     {
-      "rank": 255,
-      "player_id": "00-0040730",
-      "player_name": "R.Harvey",
-      "player_full_name": "RJ Harvey",
-      "team": "DEN",
-      "position": "RB",
-      "opponent": "vs BUF",
-      "kickoff": "Friday 16:30 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szxmro5enrxlscvv67xg",
-      "xtd_per_game": 0.0879,
-      "anytime_td_prob": 0.0841,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.0,
-        "earlier_chances_per_game": 0.857,
-        "recent_tds": 1
-      },
-      "games_scored_last_10": 3,
-      "display": {
-        "player_name": "R. HARVEY",
-        "hero": "8%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "3 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 6,
-      "end_zone_targets": 0,
-      "tds_last_10": 3,
-      "window_games": 10,
-      "inside_10_targets": 1,
-      "inside_10_carries": 1,
-      "goal_line_carries": 1,
-      "games_played": 17,
-      "end_zone_targets_pg": 0.038,
-      "inside_10_carries_pg": 0.1378,
-      "inside_10_targets_pg": 0.1253,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0154,
-        "inside_10_carries": 0.038,
-        "inside_10_targets": 0.0346
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 256,
+      "rank": 253,
       "player_id": "00-0026498",
       "player_name": "M.Stafford",
       "player_full_name": "Matthew Stafford",
@@ -12934,7 +12784,57 @@
       "flags": []
     },
     {
-      "rank": 257,
+      "rank": 254,
+      "player_id": "00-0040730",
+      "player_name": "R.Harvey",
+      "player_full_name": "RJ Harvey",
+      "team": "DEN",
+      "position": "RB",
+      "opponent": "vs BUF",
+      "kickoff": "Friday 16:30 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szxmro5enrxlscvv67xg",
+      "xtd_per_game": 0.0879,
+      "anytime_td_prob": 0.0841,
+      "trend": {
+        "direction": "down",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.0,
+        "earlier_chances_per_game": 0.857,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 3,
+      "display": {
+        "player_name": "R. HARVEY",
+        "hero": "8%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "3 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "COOLING OFF",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 6,
+      "end_zone_targets": 0,
+      "tds_last_10": 3,
+      "window_games": 10,
+      "inside_10_targets": 1,
+      "inside_10_carries": 1,
+      "goal_line_carries": 1,
+      "games_played": 17,
+      "end_zone_targets_pg": 0.038,
+      "inside_10_carries_pg": 0.1378,
+      "inside_10_targets_pg": 0.1253,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0154,
+        "inside_10_carries": 0.038,
+        "inside_10_targets": 0.0346
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 255,
       "player_id": "00-0038619",
       "player_name": "A.Iosivas",
       "player_full_name": "Andrei Iosivas",
@@ -12984,7 +12884,7 @@
       "flags": []
     },
     {
-      "rank": 258,
+      "rank": 256,
       "player_id": "00-0040718",
       "player_name": "T.Hunter",
       "player_full_name": "Travis Hunter",
@@ -13030,61 +12930,11 @@
         "inside_10_carries": 0.0213,
         "inside_10_targets": 0.037
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
-      "rank": 259,
-      "player_id": "00-0030565",
-      "player_name": "G.Smith",
-      "player_full_name": "Geno Smith",
-      "team": "NYJ",
-      "position": "QB",
-      "opponent": "vs NE",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q8wfqvmy7cwxdi35dtby",
-      "xtd_per_game": 0.0805,
-      "anytime_td_prob": 0.0773,
-      "trend": {
-        "direction": "up",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.667,
-        "earlier_chances_per_game": 0.0,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 0,
-      "display": {
-        "player_name": "G. SMITH",
-        "hero": "8%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "0 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 0,
-      "tds_last_10": 0,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 2,
-      "goal_line_carries": 0,
-      "games_played": 14,
-      "end_zone_targets_pg": 0.0444,
-      "inside_10_carries_pg": 0.1855,
-      "inside_10_targets_pg": 0.0413,
-      "xtd_contribution": {
-        "end_zone_targets": 0.018,
-        "inside_10_carries": 0.0511,
-        "inside_10_targets": 0.0114
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 260,
+      "rank": 257,
       "player_id": "00-0036898",
       "player_name": "D.Mills",
       "player_full_name": "Davis Mills",
@@ -13134,7 +12984,57 @@
       "flags": []
     },
     {
-      "rank": 261,
+      "rank": 258,
+      "player_id": "00-0030565",
+      "player_name": "G.Smith",
+      "player_full_name": "Geno Smith",
+      "team": "NYJ",
+      "position": "QB",
+      "opponent": "vs NE",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q8wfqvmy7cwxdi35dtby",
+      "xtd_per_game": 0.0805,
+      "anytime_td_prob": 0.0773,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.667,
+        "earlier_chances_per_game": 0.0,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 0,
+      "display": {
+        "player_name": "G. SMITH",
+        "hero": "8%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "0 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 0,
+      "tds_last_10": 0,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 2,
+      "goal_line_carries": 0,
+      "games_played": 14,
+      "end_zone_targets_pg": 0.0444,
+      "inside_10_carries_pg": 0.1855,
+      "inside_10_targets_pg": 0.0413,
+      "xtd_contribution": {
+        "end_zone_targets": 0.018,
+        "inside_10_carries": 0.0511,
+        "inside_10_targets": 0.0114
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 259,
       "player_id": "00-0035208",
       "player_name": "O.Zaccheaus",
       "player_full_name": "Olamide Zaccheaus",
@@ -13184,7 +13084,7 @@
       "flags": []
     },
     {
-      "rank": 262,
+      "rank": 260,
       "player_id": "00-0037801",
       "player_name": "K.Turpin",
       "player_full_name": "KaVontae Turpin",
@@ -13234,7 +13134,7 @@
       "flags": []
     },
     {
-      "rank": 263,
+      "rank": 261,
       "player_id": "00-0034351",
       "player_name": "D.Goedert",
       "player_full_name": "Dallas Goedert",
@@ -13284,7 +13184,7 @@
       "flags": []
     },
     {
-      "rank": 264,
+      "rank": 262,
       "player_id": "00-0033873",
       "player_name": "P.Mahomes",
       "player_full_name": "Patrick Mahomes",
@@ -13334,7 +13234,7 @@
       "flags": []
     },
     {
-      "rank": 265,
+      "rank": 263,
       "player_id": "00-0033858",
       "player_name": "J.Smith",
       "player_full_name": "Jonnu Smith",
@@ -13384,7 +13284,7 @@
       "flags": []
     },
     {
-      "rank": 266,
+      "rank": 264,
       "player_id": "00-0036637",
       "player_name": "N.Gray",
       "player_full_name": "Noah Gray",
@@ -13434,7 +13334,7 @@
       "flags": []
     },
     {
-      "rank": 267,
+      "rank": 265,
       "player_id": "00-0034869",
       "player_name": "S.Darnold",
       "player_full_name": "Sam Darnold",
@@ -13484,7 +13384,7 @@
       "flags": []
     },
     {
-      "rank": 268,
+      "rank": 266,
       "player_id": "00-0037004",
       "player_name": "H.Long",
       "player_full_name": "Hunter Long",
@@ -13534,7 +13434,7 @@
       "flags": []
     },
     {
-      "rank": 269,
+      "rank": 267,
       "player_id": "00-0039875",
       "player_name": "R.Davis",
       "player_full_name": "Ray Davis",
@@ -13584,7 +13484,7 @@
       "flags": []
     },
     {
-      "rank": 270,
+      "rank": 268,
       "player_id": "00-0037304",
       "player_name": "C.Heyward",
       "player_full_name": "Connor Heyward",
@@ -13634,7 +13534,7 @@
       "flags": []
     },
     {
-      "rank": 271,
+      "rank": 269,
       "player_id": "00-0039920",
       "player_name": "M.Corley",
       "player_full_name": "Malachi Corley",
@@ -13680,11 +13580,11 @@
         "inside_10_carries": 0.0231,
         "inside_10_targets": 0.0171
       },
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": []
     },
     {
-      "rank": 272,
+      "rank": 270,
       "player_id": "00-0039530",
       "player_name": "B.Spann-Ford",
       "player_full_name": "Brevyn Spann-Ford",
@@ -13734,7 +13634,7 @@
       "flags": []
     },
     {
-      "rank": 273,
+      "rank": 271,
       "player_id": "00-0036945",
       "player_name": "J.Fields",
       "player_full_name": "Justin Fields",
@@ -13784,7 +13684,7 @@
       "flags": []
     },
     {
-      "rank": 274,
+      "rank": 272,
       "player_id": "00-0039163",
       "player_name": "C.Stroud",
       "player_full_name": "C.J. Stroud",
@@ -13834,57 +13734,7 @@
       "flags": []
     },
     {
-      "rank": 275,
-      "player_id": "00-0026158",
-      "player_name": "J.Flacco",
-      "player_full_name": "Joe Flacco",
-      "team": "CIN",
-      "position": "QB",
-      "opponent": "@ IND",
-      "kickoff": "Saturday 16:30 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dre1d2f2d6dxqohzn5l2",
-      "xtd_per_game": 0.0575,
-      "anytime_td_prob": 0.0559,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.0,
-        "earlier_chances_per_game": 0.857,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 1,
-      "display": {
-        "player_name": "J. FLACCO",
-        "hero": "6%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "1 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 6,
-      "end_zone_targets": 0,
-      "tds_last_10": 1,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 10,
-      "end_zone_targets_pg": 0.057,
-      "inside_10_carries_pg": 0.0718,
-      "inside_10_targets_pg": 0.053,
-      "xtd_contribution": {
-        "end_zone_targets": 0.0231,
-        "inside_10_carries": 0.0198,
-        "inside_10_targets": 0.0146
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 276,
+      "rank": 273,
       "player_id": "00-0032268",
       "player_name": "M.Mariota",
       "player_full_name": "Marcus Mariota",
@@ -13934,57 +13784,57 @@
       "flags": []
     },
     {
-      "rank": 277,
-      "player_id": "00-0039356",
-      "player_name": "J.Sanders",
-      "player_full_name": "Ja'Tavion Sanders",
-      "team": "CAR",
-      "position": "TE",
-      "opponent": "@ PIT",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/le2akm1cbou170ioctxl",
-      "xtd_per_game": 0.0537,
-      "anytime_td_prob": 0.0523,
+      "rank": 274,
+      "player_id": "00-0026158",
+      "player_name": "J.Flacco",
+      "player_full_name": "Joe Flacco",
+      "team": "CIN",
+      "position": "QB",
+      "opponent": "@ IND",
+      "kickoff": "Saturday 16:30 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dre1d2f2d6dxqohzn5l2",
+      "xtd_per_game": 0.0575,
+      "anytime_td_prob": 0.0559,
       "trend": {
-        "direction": "up",
+        "direction": "down",
         "recent_games": 3,
         "earlier_games": 7,
         "games_in_window": 10,
-        "recent_chances_per_game": 0.333,
-        "earlier_chances_per_game": 0.143,
-        "recent_tds": 1
+        "recent_chances_per_game": 0.0,
+        "earlier_chances_per_game": 0.857,
+        "recent_tds": 0
       },
       "games_scored_last_10": 1,
       "display": {
-        "player_name": "J. SANDERS",
-        "hero": "5%",
+        "player_name": "J. FLACCO",
+        "hero": "6%",
         "hero_label": "CHANCE TO SCORE",
         "stat_1": "1 OF 10",
         "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "HEATING UP",
+        "stat_2": "COOLING OFF",
         "stat_2_label": "LAST 3 GAMES"
       },
-      "inside_10_opportunities": 2,
-      "end_zone_targets": 2,
+      "inside_10_opportunities": 6,
+      "end_zone_targets": 0,
       "tds_last_10": 1,
       "window_games": 10,
       "inside_10_targets": 0,
       "inside_10_carries": 0,
       "goal_line_carries": 0,
-      "games_played": 11,
-      "end_zone_targets_pg": 0.0532,
-      "inside_10_carries_pg": 0.067,
-      "inside_10_targets_pg": 0.0495,
+      "games_played": 10,
+      "end_zone_targets_pg": 0.057,
+      "inside_10_carries_pg": 0.0718,
+      "inside_10_targets_pg": 0.053,
       "xtd_contribution": {
-        "end_zone_targets": 0.0216,
-        "inside_10_carries": 0.0185,
-        "inside_10_targets": 0.0137
+        "end_zone_targets": 0.0231,
+        "inside_10_carries": 0.0198,
+        "inside_10_targets": 0.0146
       },
       "injury_flag": "",
       "flags": []
     },
     {
-      "rank": 278,
+      "rank": 275,
       "player_id": "00-0038705",
       "player_name": "E.Demercado",
       "player_full_name": "Emari Demercado",
@@ -14034,7 +13884,57 @@
       "flags": []
     },
     {
-      "rank": 279,
+      "rank": 276,
+      "player_id": "00-0039356",
+      "player_name": "J.Sanders",
+      "player_full_name": "Ja'Tavion Sanders",
+      "team": "CAR",
+      "position": "TE",
+      "opponent": "@ PIT",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/le2akm1cbou170ioctxl",
+      "xtd_per_game": 0.0537,
+      "anytime_td_prob": 0.0523,
+      "trend": {
+        "direction": "up",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.333,
+        "earlier_chances_per_game": 0.143,
+        "recent_tds": 1
+      },
+      "games_scored_last_10": 1,
+      "display": {
+        "player_name": "J. SANDERS",
+        "hero": "5%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "1 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "HEATING UP",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 2,
+      "end_zone_targets": 2,
+      "tds_last_10": 1,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 11,
+      "end_zone_targets_pg": 0.0532,
+      "inside_10_carries_pg": 0.067,
+      "inside_10_targets_pg": 0.0495,
+      "xtd_contribution": {
+        "end_zone_targets": 0.0216,
+        "inside_10_carries": 0.0185,
+        "inside_10_targets": 0.0137
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 277,
       "player_id": "00-0038979",
       "player_name": "C.Tillman",
       "player_full_name": "Cedric Tillman",
@@ -14084,57 +13984,7 @@
       "flags": []
     },
     {
-      "rank": 280,
-      "player_id": "00-0033375",
-      "player_name": "T.Patrick",
-      "player_full_name": "Tim Patrick",
-      "team": "NYJ",
-      "position": "WR",
-      "opponent": "vs NE",
-      "kickoff": "Sunday 13:00 ET",
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hzzzzdwgxmowculsr6q2",
-      "xtd_per_game": 0.0474,
-      "anytime_td_prob": 0.0463,
-      "trend": {
-        "direction": "down",
-        "recent_games": 3,
-        "earlier_games": 7,
-        "games_in_window": 10,
-        "recent_chances_per_game": 0.0,
-        "earlier_chances_per_game": 0.429,
-        "recent_tds": 0
-      },
-      "games_scored_last_10": 2,
-      "display": {
-        "player_name": "T. PATRICK",
-        "hero": "5%",
-        "hero_label": "CHANCE TO SCORE",
-        "stat_1": "2 OF 10",
-        "stat_1_label": "GAMES W/ A TD",
-        "stat_2": "COOLING OFF",
-        "stat_2_label": "LAST 3 GAMES"
-      },
-      "inside_10_opportunities": 3,
-      "end_zone_targets": 4,
-      "tds_last_10": 2,
-      "window_games": 10,
-      "inside_10_targets": 0,
-      "inside_10_carries": 0,
-      "goal_line_carries": 0,
-      "games_played": 13,
-      "end_zone_targets_pg": 0.047,
-      "inside_10_carries_pg": 0.0591,
-      "inside_10_targets_pg": 0.0437,
-      "xtd_contribution": {
-        "end_zone_targets": 0.019,
-        "inside_10_carries": 0.0163,
-        "inside_10_targets": 0.012
-      },
-      "injury_flag": "",
-      "flags": []
-    },
-    {
-      "rank": 281,
+      "rank": 278,
       "player_id": "00-0039798",
       "player_name": "I.Davis",
       "player_full_name": "Isaiah Davis",
@@ -14184,7 +14034,57 @@
       "flags": []
     },
     {
-      "rank": 282,
+      "rank": 279,
+      "player_id": "00-0033375",
+      "player_name": "T.Patrick",
+      "player_full_name": "Tim Patrick",
+      "team": "NYJ",
+      "position": "WR",
+      "opponent": "vs NE",
+      "kickoff": "Sunday 13:00 ET",
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hzzzzdwgxmowculsr6q2",
+      "xtd_per_game": 0.0474,
+      "anytime_td_prob": 0.0463,
+      "trend": {
+        "direction": "down",
+        "recent_games": 3,
+        "earlier_games": 7,
+        "games_in_window": 10,
+        "recent_chances_per_game": 0.0,
+        "earlier_chances_per_game": 0.429,
+        "recent_tds": 0
+      },
+      "games_scored_last_10": 2,
+      "display": {
+        "player_name": "T. PATRICK",
+        "hero": "5%",
+        "hero_label": "CHANCE TO SCORE",
+        "stat_1": "2 OF 10",
+        "stat_1_label": "GAMES W/ A TD",
+        "stat_2": "COOLING OFF",
+        "stat_2_label": "LAST 3 GAMES"
+      },
+      "inside_10_opportunities": 3,
+      "end_zone_targets": 4,
+      "tds_last_10": 2,
+      "window_games": 10,
+      "inside_10_targets": 0,
+      "inside_10_carries": 0,
+      "goal_line_carries": 0,
+      "games_played": 13,
+      "end_zone_targets_pg": 0.047,
+      "inside_10_carries_pg": 0.0591,
+      "inside_10_targets_pg": 0.0437,
+      "xtd_contribution": {
+        "end_zone_targets": 0.019,
+        "inside_10_carries": 0.0163,
+        "inside_10_targets": 0.012
+      },
+      "injury_flag": "",
+      "flags": []
+    },
+    {
+      "rank": 280,
       "player_id": "00-0035662",
       "player_name": "M.Brown",
       "player_full_name": "Marquise Brown",

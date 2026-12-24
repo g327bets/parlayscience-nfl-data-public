@@ -14,7 +14,7 @@
     "completed_weeks": 15,
     "first_kickoff": "2026-12-24",
     "last_game": "2026-12-28",
-    "generated_at_et": "2026-12-23T13:58:48-05:00",
+    "generated_at_et": "2026-12-24T13:42:59-05:00",
     "label": "2026-week-16"
   },
   "method": {
@@ -862,7 +862,7 @@
       "kickoff": "Sunday 13:00 ET",
       "score": 2.93,
       "games_played": 14,
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [
         "rookie"
       ],
@@ -1091,7 +1091,7 @@
       "kickoff": "Sunday 13:00 ET",
       "score": 2.765,
       "games_played": 7,
-      "injury_flag": "",
+      "injury_flag": "Questionable",
       "flags": [
         "rookie"
       ],

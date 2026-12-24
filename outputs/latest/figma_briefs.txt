@@ -1,4 +1,4 @@
-Generated at 2026-12-23 13:59:35 EST
+Generated at 2026-12-24 13:43:45 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
@@ -175,7 +175,7 @@ Support Stats:
 
 CARD 19 (alternate)
 HERO: 0.48 Expected TD/Game
-PLAYER: Bhayshul Tuten (JAX)
+PLAYER: Bhayshul Tuten (JAX) [Questionable]
 MATCHUP: @ DAL (Sunday 20:20 ET)
 Support Stats:
   Inside 10 Opportunities: 22
@@ -361,7 +361,7 @@ Support Stats:
 
 CARD 19 (alternate)
 HERO: 15.9 Touches/Game
-PLAYER: Rhamondre Stevenson (NE)
+PLAYER: Rhamondre Stevenson (NE) [Questionable]
 MATCHUP: @ NYJ (Sunday 13:00 ET)
 Support Stats:
   Carries/Game: 12.8
