@@ -1,4 +1,4 @@
-Generated at 2026-12-29 14:55:41 EST
+Generated at 2026-12-30 20:01:52 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
@@ -13,7 +13,7 @@ Visual layout: TODO - not yet designed
 
 [FEATURED] CARD 1
 HERO: 0.74 Expected TD/Game
-PLAYER: Jahmyr Gibbs (DET) [Questionable]
+PLAYER: Jahmyr Gibbs (DET)
 MATCHUP: @ CHI (Sunday 16:25 ET)
 Support Stats:
   Inside 10 Opportunities: 30
@@ -199,7 +199,7 @@ Visual layout: TODO - not yet designed
 
 [FEATURED] CARD 1
 HERO: 26.7 Touches/Game
-PLAYER: Jahmyr Gibbs (DET) [Questionable]
+PLAYER: Jahmyr Gibbs (DET)
 MATCHUP: @ CHI (Sunday 16:25 ET)
 Support Stats:
   Carries/Game: 22.3
@@ -226,7 +226,7 @@ Support Stats:
 
 [FEATURED] CARD 4
 HERO: 21.9 Touches/Game
-PLAYER: Bijan Robinson (ATL) [Questionable]
+PLAYER: Bijan Robinson (ATL)
 MATCHUP: vs NO (Sunday 13:00 ET)
 Support Stats:
   Carries/Game: 18.4
@@ -334,7 +334,7 @@ Support Stats:
 
 CARD 16 (alternate)
 HERO: 15.5 Touches/Game
-PLAYER: Rhamondre Stevenson (NE)
+PLAYER: Rhamondre Stevenson (NE) [Questionable]
 MATCHUP: vs DEN (Sunday 20:20 ET)
 Support Stats:
   Carries/Game: 12.3
@@ -361,7 +361,7 @@ Support Stats:
 
 CARD 19 (alternate)
 HERO: 16.8 Touches/Game
-PLAYER: Ollie Gordon II (MIA)
+PLAYER: Ollie Gordon II (MIA) [Questionable]
 MATCHUP: vs BUF (Sunday 13:00 ET)
 Support Stats:
   Carries/Game: 14.8
@@ -448,7 +448,7 @@ Support Stats:
 
 CARD 8 (alternate)
 HERO: 9.3 Targets/Game
-PLAYER: DeVonta Smith (PHI)
+PLAYER: DeVonta Smith (PHI) [Questionable]
 MATCHUP: @ SF (Sunday 16:25 ET)
 Support Stats:
   Target Share: 28.3%
