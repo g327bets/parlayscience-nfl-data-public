@@ -1,4 +1,4 @@
-Generated at 2026-12-30 20:01:52 EST
+Generated at 2026-12-31 14:49:45 EST
 
 Copy any block below into a Figma template — text only, full data in JSON
 
@@ -57,7 +57,7 @@ Support Stats:
   TDs (Last 10 Games): 8
 
 CARD 6 (alternate)
-HERO: 0.58 Expected TD/Game
+HERO: 0.61 Expected TD/Game
 PLAYER: D'Andre Swift (CHI)
 MATCHUP: vs DET (Sunday 16:25 ET)
 Support Stats:
@@ -139,21 +139,21 @@ Support Stats:
 
 CARD 15 (alternate)
 HERO: 0.52 Expected TD/Game
-PLAYER: Ja'Marr Chase (CIN)
-MATCHUP: vs BAL (Thursday 20:15 ET)
-Support Stats:
-  Inside 10 Opportunities: 6
-  End Zone Targets: 12
-  TDs (Last 10 Games): 5
-
-CARD 16 (alternate)
-HERO: 0.52 Expected TD/Game
 PLAYER: George Pickens (DAL)
 MATCHUP: vs NYG (Sunday 13:00 ET)
 Support Stats:
   Inside 10 Opportunities: 8
   End Zone Targets: 11
   TDs (Last 10 Games): 8
+
+CARD 16 (alternate)
+HERO: 0.52 Expected TD/Game
+PLAYER: Ja'Marr Chase (CIN)
+MATCHUP: vs BAL (Thursday 20:15 ET)
+Support Stats:
+  Inside 10 Opportunities: 6
+  End Zone Targets: 12
+  TDs (Last 10 Games): 5
 
 CARD 17 (alternate)
 HERO: 0.51 Expected TD/Game
@@ -293,7 +293,7 @@ PLAYER: D'Andre Swift (CHI)
 MATCHUP: vs DET (Sunday 16:25 ET)
 Support Stats:
   Carries/Game: 15.5
-  Targets/Game: 3.3
+  Targets/Game: 3.4
   Snap Share: 60.1%
 
 CARD 12 (alternate)
@@ -492,11 +492,11 @@ Support Stats:
   Receptions/Game: 5.5
 
 CARD 13 (alternate)
-HERO: 8.1 Targets/Game
+HERO: 8.2 Targets/Game
 PLAYER: Drake London (ATL) [Questionable]
 MATCHUP: vs NO (Sunday 13:00 ET)
 Support Stats:
-  Target Share: 24.3%
+  Target Share: 24.5%
   Red Zone Targets: 15
   Receptions/Game: 5.1
 
